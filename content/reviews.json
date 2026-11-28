@@ -298,7 +298,7 @@
     "reviewed_at": null,
     "review_after_days": 30,
     "sha256": "556762e2668cb6f240af7e46b49f0d331b6c5506d31fe84b7f7355a5fbff8039",
-    "notes": "Partial inspection on 2026-09-28 and re-checked 2026-11-13: the 2022 foundational explanation is readable and supports the scoped multi-metric method notes, but the live JavaScript suite directory/results were not directly rendered in the review environment. Full resource review remains pending; no completed-review date claimed."
+    "notes": "Partial inspection on 2026-09-28, re-checked 2026-11-13 and 2026-11-29 Canberra: re-read the 2022 foundational article and the resource reading guidance. The article supports multiple metrics, explicit coverage gaps and controlled adaptation, and labels its findings a snapshot. The public HELM landing page returned no readable lines in the source reader on 2026-11-29; current suites, dates, model coverage and results could not be inspected. No benchmark or model call. Full resource review remains pending; revision, null review date and fingerprint retained. Evidence is in docs/WEEKEND_REVIEW_2026-11-27.md round 7."
   },
   "resource:swe-bench": {
     "revision": 1,

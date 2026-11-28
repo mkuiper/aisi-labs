@@ -1,5 +1,12 @@
 # Changes
 
+## 29 November 2026 — HELM review limitation recorded
+
+- Re-inspected HELM's resource guidance against Stanford's 2022 article.
+  The current landing page returned no readable text in the source reader.
+- Full review remains pending. Learner content, revision, review date and
+  fingerprint are unchanged. Evidence is in the weekend review log.
+
 ## 28 November 2026 — commerce activity settles between steps
 
 - Commerce pulses run once per selected step. Only connections into active

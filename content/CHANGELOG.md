@@ -1,5 +1,19 @@
 # Learning material history
 
+## 2026-11-29 — HELM partial methodology inspection
+
+- Queue item 7: re-read the complete HELM resource record, its rendering and
+  external-navigation gate, and Stanford's foundational article at
+  https://crfm.stanford.edu/2022/11/17/helm.html after disclosing the destination.
+  The article supports comparing multiple measures, identifying coverage gaps
+  and controlling how models are prompted. Its results are a dated snapshot.
+- https://crfm.stanford.edu/helm/ returned no readable lines in the source
+  reader. Current suite methods, dates, models and results remain unverified.
+  No benchmark, live account or model call was used as a substitute.
+- No instructional change. Updated resource:helm's limitation note only;
+  revision 1, null reviewed_at and existing fingerprint remain. Full resource
+  review is still pending. Checks and remaining work are in the weekend log.
+
 ## 2026-11-28 — commerce activity settles between steps
 
 - Queue item 6: inspected both five-step commerce scenarios, fictional $42/$68

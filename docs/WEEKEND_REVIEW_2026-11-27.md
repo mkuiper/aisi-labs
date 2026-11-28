@@ -67,8 +67,9 @@ Five-hour spacing limits frequency; bounded scope limits token use.
 6. [x] Review the commerce walkthrough's instructional motion. Keep the fictional
    amounts, mandate limits and distinction between a demonstration and enforcement.
    Completed in round 6 below.
-7. Inspect HELM's unreviewed resource against its primary methodology. Leave
-   it unreviewed if the source cannot be read adequately.
+7. [x] Inspect HELM's unreviewed resource against its primary methodology. Leave
+   it unreviewed if the source cannot be read adequately. Completed in round 7;
+   the inspection is complete, but the full resource review remains pending.
 8. Review one remaining lesson or exercise selected from evidence found above.
 9. Write a Monday handover: completed commits, checks, source limitations,
    remaining work and any decisions needed from the owner.
@@ -386,3 +387,49 @@ force to the existing remote; preserve a local commit if the push fails.
   weakened. The staged diff is inspected before committing.
   The focused commit subject is `End commerce activity pulses between steps`.
   The final response reports the push outcome; no success is assumed here.
+
+## Round 7 — 29 November 2026 Canberra, HELM methodology limitation
+
+- Completed queue item 7's inspection only, starting from clean main at
+  069a642. Read the required guidance and tracked learning-review skill.
+  Inspected the complete resource:helm record, its pending metadata,
+  resourceCard(), keepCurrentPage() and externalSiteDialog() in web/programme.js,
+  plus existing resource checks in scripts/smoke.mjs. No instructional change.
+- Disclosed both external destinations before read-only retrieval:
+  https://crfm.stanford.edu/helm/ and
+  https://crfm.stanford.edu/2022/11/17/helm.html .
+  The foundational article was readable in full. Its methodology sections
+  support multiple measures, explicit coverage gaps and controlled adaptation.
+  Its conclusion calls the findings a snapshot. The resource already dates
+  this explanation to 2022 and makes no current winner claim.
+- The live HELM landing page returned zero readable lines in the source
+  reader. Current suites, release dates, included models and result tables
+  could not be inspected. This is a source-reader limitation, not evidence
+  that the website is unavailable or its evaluation method is unsound.
+  No broader source fetch, external browser session, benchmark or model call
+  was used to substitute for the missing inspection.
+- Full resource review remains pending. Updated the limitation note only;
+  resource:helm remains revision 1 with null reviewed_at and unchanged
+  fingerprint. All other review records remain unchanged. Offline audit:
+  51 in-date, three changed (lesson:ai-basics, lesson:context, doc:programme),
+  one unreviewed (resource:helm). Updated both changelogs. Architecture,
+  programme, learner text, interactions and exercise instructions are unchanged.
+- All 80 unit/HTTP tests pass on this Omarchy host. The previously recorded
+  fixture HTTP 404 cleanup ResourceWarning recurred. Syntax checks pass for
+  app.js, programme.js, session.js, feedback.js and smoke.mjs. Git whitespace
+  check passes. No tests changed or weakened. Browser smoke and new layout
+  captures were not run because there is no lesson or UI change.
+- Tests do not establish factual currency of live results, learner
+  comprehension, screen-reader usability, live authentication, hardware
+  acceptance or network separation. No learner data, credentials or existing
+  browser profiles were read. Fake fixtures and temporary roots were used.
+  Public-only, NO OFFICIAL and NEVER government-network/account boundaries
+  remain. No installs, upgrades, paid calls, account connections, image
+  generation, deployment, network-control, runner or schedule edits.
+- Next round starts at item 8, followed by item 9's Monday handover. The
+  candidate from round 5 remains AI basics' image-generation wording; verify
+  architecture-specific primary sources before deciding on a change. HELM's
+  full review is still separate pending work and must not be marked current.
+- No unrelated edits appeared. Inspect the staged diff before committing.
+  The focused commit subject is `Record HELM methodology review limitation`.
+  The final response reports the push outcome to existing origin main.
