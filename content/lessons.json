@@ -13,7 +13,7 @@
       [
         "Generating is not the same as looking up",
         "A generative model creates text, images or other content from patterns learned in training. A language model produces a reply from its input. That reply is not a lookup in a checked database.",
-        "For a transformer language model, input is split into tokens and the model predicts a likely next token from the tokens so far. That is not a lookup in a verified record, so a fluent sentence can mix a learned pattern with an invented detail. Many image models generate in one pass instead."
+        "For a transformer language model, input is split into tokens and the model predicts a likely next token from the tokens so far. That is not a lookup in a verified record, so a fluent sentence can mix a learned pattern with an invented detail. Image generation uses different methods. For example, the diffusion models in the linked papers generate through repeated steps that remove noise, rather than predicting the next word."
       ],
       [
         "Training and using a model are different",
@@ -69,6 +69,14 @@
       [
         "Anthropic: reducing unsupported claims",
         "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+      ],
+      [
+        "Ho et al. (2020): denoising diffusion models",
+        "https://arxiv.org/abs/2006.11239"
+      ],
+      [
+        "Rombach et al. (2022): latent diffusion models",
+        "https://arxiv.org/abs/2112.10752"
       ],
       [
         "Google Cloud: API keys",

@@ -32,6 +32,8 @@ notices and an explicit replacement statement to practise source priority.
 
 AI basics and the glossary explain training parameters as learned numbers.
 Technical detail remains optional in the Dig deeper disclosures.
+The generation note uses diffusion papers as an example of repeated denoising,
+without treating every image model as having the same architecture.
 
 The commerce walkthrough uses brief activity highlights for each selected step.
 Learners pace both fictional carts with step controls. Its arrows connect layers,

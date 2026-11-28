@@ -1,5 +1,11 @@
 # Changes
 
+## 29 November 2026 — qualify image-generation mechanics
+
+- AI basics replaces its one-pass image-generation claim with a cited example
+  of repeated denoising from diffusion research. Technical detail stays optional.
+- This partial correction retains earlier review dates and fingerprints.
+
 ## 29 November 2026 — HELM review limitation recorded
 
 - Re-inspected HELM's resource guidance against Stanford's 2022 article.

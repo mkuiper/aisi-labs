@@ -1,5 +1,20 @@
 # Learning material history
 
+## 2026-11-29 — diffusion example in AI basics
+
+- Queue item 8: corrected the optional generation note's one-pass claim.
+  The linked diffusion models use repeated denoising; the note presents this
+  as an example rather than a rule for every image architecture.
+- Read Ho et al. (2020), sections 2–3 and sampling Algorithm 2,
+  https://arxiv.org/abs/2006.11239 (HTML v2), and Rombach et al. (2022),
+  introduction and method, https://arxiv.org/abs/2112.10752 (HTML v2),
+  on 29 November after disclosing both destinations. Both were readable.
+  The latter distinguishes repeated latent denoising from final pixel decoding.
+- Incremented lesson:ai-basics to revision 5 and doc:programme to 16.
+  Earlier dates and fingerprints remain: other lesson sources, provider terms
+  and prices were not re-reviewed. No model or generation exercise was run.
+  Browser inspection and verification limits are in the weekend review log.
+
 ## 2026-11-29 — HELM partial methodology inspection
 
 - Queue item 7: re-read the complete HELM resource record, its rendering and

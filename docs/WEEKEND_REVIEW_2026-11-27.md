@@ -70,7 +70,8 @@ Five-hour spacing limits frequency; bounded scope limits token use.
 7. [x] Inspect HELM's unreviewed resource against its primary methodology. Leave
    it unreviewed if the source cannot be read adequately. Completed in round 7;
    the inspection is complete, but the full resource review remains pending.
-8. Review one remaining lesson or exercise selected from evidence found above.
+8. [x] Review one remaining lesson or exercise selected from evidence found above.
+   Completed in round 8 below: AI basics' image-generation note.
 9. Write a Monday handover: completed commits, checks, source limitations,
    remaining work and any decisions needed from the owner.
 
@@ -433,3 +434,53 @@ force to the existing remote; preserve a local commit if the push fails.
 - No unrelated edits appeared. Inspect the staged diff before committing.
   The focused commit subject is `Record HELM methodology review limitation`.
   The final response reports the push outcome to existing origin main.
+
+## Round 8 — 29 November 2026 Canberra, diffusion example in AI basics
+
+- Completed queue item 8 only, starting from clean main at ff66269.
+  Read the required repository guidance and tracked learning-review skill.
+  Followed round 5's evidence: the optional generation note said many image
+  models generate in one pass. Inspected AI basics' sections, glossary,
+  registration question and feedback, source links and disclosure rendering.
+- Disclosed https://arxiv.org/abs/2006.11239 and
+  https://arxiv.org/abs/2112.10752 before read-only retrieval. Read their
+  abstracts and HTML v2 papers: Ho et al. (2020), sections 2–3 and sampling
+  Algorithm 2, and Rombach et al. (2022), introduction and method description.
+  Both were readable. Ho's sampling algorithm repeatedly removes noise;
+  Rombach distinguishes iterative diffusion from final pixel decoding.
+- One instructional correction: replaced the one-pass claim with repeated
+  denoising as an example from those papers, without generalising to every
+  image architecture. Added both papers to Further reading. No image, model
+  call or generation exercise was used. Existing question and glossary remain.
+- Incremented lesson:ai-basics to revision 5 and doc:programme to 16.
+  Earlier review dates and fingerprints remain. This is a partial correction,
+  not a complete source/exercise re-review. Other sources, provider terms,
+  prices and current product architectures were not rechecked. Updated
+  architecture, programme and both changelogs.
+- Offline audit: 51 in-date, three changed (lesson:ai-basics, lesson:context,
+  doc:programme), one unreviewed (resource:helm). HELM's live suites and results
+  still require adequate source inspection before a full review is recorded.
+- All 80 unit/HTTP tests pass on this Omarchy host. The known fixture HTTP 404
+  cleanup ResourceWarning recurred. Syntax checks pass for app.js, programme.js,
+  session.js, feedback.js and smoke.mjs. No tests were weakened.
+- Added isolated browser coverage for opening the generation disclosure with
+  Enter at 320, 390 and 1440 pixels, overflow and presence of both paper links.
+  Existing checks cover all three question answers/retries and zero requests
+  during disclosures and retries. Visually inspected the expanded generation
+  note at all three widths: readable wrapping and visible keyboard focus.
+  Captures remain ignored reports/weekend-basics-generation-*.png.
+- Full isolated Chromium smoke and Git whitespace checks pass. The staged
+  diff was inspected; it contains only this correction, supporting checks,
+  required documentation and the round log.
+- Automated checks do not establish screen-reader usability, comprehension,
+  full factual currency, real-tool safety, authentication, hardware acceptance,
+  spend enforcement, network separation or deployment approval.
+- No unrelated edits appeared. No learner data, credentials or existing browser
+  profiles were inspected. Tests use fake fixtures and temporary state/profile
+  roots. Public-only, NO OFFICIAL and NEVER government-network/account
+  boundaries remain. No installs, upgrades, paid calls, account connections,
+  image generation, deployment, network controls, runner or schedule changes.
+- Only item 9, the Monday handover, remains in the queue. This round ends after
+  its focused commit, `Explain diffusion generation without a one-pass claim`.
+  Inspect staged changes before committing; the final response reports the
+  push outcome to existing origin main. No push success is assumed here.

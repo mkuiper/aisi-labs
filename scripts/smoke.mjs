@@ -226,6 +226,14 @@ try{
   for(const width of [320,390,1440]){
     await cdp('Emulation.setDeviceMetricsOverride',{width,height:1080,deviceScaleFactor:1,mobile:false});
     await go('#learn/ai-basics');
+    await evaluate('document.querySelector(".section-detail summary").focus()');
+    await cdp('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',windowsVirtualKeyCode:13});
+    await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+    assert(await evaluate('document.querySelector(".section-detail").open'));
+    await noOverflow('AI basics expanded generation '+width);
+    await evaluate('document.querySelector(".article-section").scrollIntoView()');
+    await screenshot('weekend-basics-generation-'+width,false);
+    assert(await evaluate(`[...document.querySelectorAll('.sources a')].filter(a=>['https://arxiv.org/abs/2006.11239','https://arxiv.org/abs/2112.10752'].includes(a.href)).length===2`));
     await evaluate('document.querySelectorAll(".section-detail summary")[1].focus()');
     await cdp('Input.dispatchKeyEvent',{type:'keyDown',key:' ',code:'Space',windowsVirtualKeyCode:32});
     await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:' ',code:'Space',windowsVirtualKeyCode:32});
