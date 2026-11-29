@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-11-29 — weekend review handover
+
+- Completed queue item 9 in docs/WEEKEND_REVIEW_2026-11-27.md, prepared on
+  Sunday for Monday. The handover records all eight review commits, fresh
+  unit/HTTP and syntax checks, earlier browser evidence and source limitations.
+- No learning content or review metadata changed. Three changed records and
+  the unreviewed HELM resource remain visible. Further review and deployment
+  acceptance work are outside the completed queue.
+
 ## 2026-11-29 — diffusion example in AI basics
 
 - Queue item 8: corrected the optional generation note's one-pass claim.

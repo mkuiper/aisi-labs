@@ -72,8 +72,9 @@ Five-hour spacing limits frequency; bounded scope limits token use.
    the inspection is complete, but the full resource review remains pending.
 8. [x] Review one remaining lesson or exercise selected from evidence found above.
    Completed in round 8 below: AI basics' image-generation note.
-9. Write a Monday handover: completed commits, checks, source limitations,
-   remaining work and any decisions needed from the owner.
+9. [x] Write a Monday handover: completed commits, checks, source limitations,
+   remaining work and any decisions needed from the owner. Prepared early in
+   round 9 on Sunday 29 November; all queue items are complete.
 
 ## Acceptance for each round
 
@@ -484,3 +485,101 @@ force to the existing remote; preserve a local commit if the push fails.
   its focused commit, `Explain diffusion generation without a one-pass claim`.
   Inspect staged changes before committing; the final response reports the
   push outcome to existing origin main. No push success is assumed here.
+
+## Round 9: Monday handover prepared Sunday 29 November 2026
+
+Prepared at approximately 11:31 Australia/Canberra, before the Monday cutoff.
+Completed queue item 9 only, starting from clean main at f9d3e85. Read the
+required guidance and tracked learning-review skill. No instructional change,
+new source review or review-metadata refresh. All nine queue items are complete.
+This handover does not imply a Monday run has occurred. Future invocations have
+no unfinished queue item; the existing runner and schedule remain unchanged.
+
+### Completed work
+
+The local Git history contains these eight review commits, in order:
+
+| Item | Commit | Result |
+| --- | --- | --- |
+| 1 | 12476f5 | Improved label contrast and narrow replay wrapping. |
+| 2 | 0a51e3a | Reduced-motion replays wait for Play. |
+| 3 | dc2f3b1 | Agent-loop stages state learner checkpoints. |
+| 4 | 983cda3 | Context question supplies evidence for source priority. |
+| 5 | a8050c4 | Training definitions explain parameters as learned numbers. |
+| 6 | 069a642 | Commerce activity pulses end between selected steps. |
+| 7 | ff66269 | Recorded HELM's source-reader limitation without marking it reviewed. |
+| 8 | f9d3e85 | Replaced the one-pass generation claim with a cited diffusion example. |
+
+Reproduce the list with `git log --reverse --oneline c527926..f9d3e85`.
+At entry, main matched the local origin/main reference, with no unpushed
+commits. That reference alone does not prove current remote state. This
+handover's commit subject is `Complete the weekend review handover`.
+Inspect its staged diff and push to the existing origin main without force.
+The final response records the actual push outcome; no success is assumed here.
+
+### Checks and evidence
+
+- Fresh verification on this Omarchy host: all 80 unit/HTTP tests pass with
+  Python 3.14.8 using `python3 -m unittest discover -s tests -v`. The known
+  fixture HTTP 404 cleanup ResourceWarning recurred; it remains unresolved.
+- Syntax checks pass with Node 26.13.1 for web/app.js, web/programme.js,
+  web/session.js, web/feedback.js and scripts/smoke.mjs using `node --check`.
+  No test or application code changed and no test was weakened.
+- The read-only `python3 scripts/review_content.py --json` audit reports
+  51 in-date, three changed and one unreviewed record. Changed records are
+  lesson:context revision 6, lesson:ai-basics revision 5 and doc:programme
+  revision 16. resource:helm remains revision 1 with null reviewed_at.
+- Rounds 1–6 and 8 recorded full isolated Chromium smoke passes and visual
+  inspection at narrow and desktop widths. Those are earlier-round evidence.
+  This documentation-only round does not rerun browser smoke or inspect new
+  layouts. Git whitespace check passes. The staged diff is inspected before
+  commit; only this handover and both changelogs are included.
+
+### Sources and limitations
+
+No external primary-source destination was fetched in this round. The source
+record below summarises earlier inspections, rather than claiming new access:
+
+- Round 5 read Google's parameter and training glossary entries on 28 November:
+  https://developers.google.com/machine-learning/glossary#parameter and
+  https://developers.google.com/machine-learning/glossary#training.
+- Round 7 read Stanford's foundational 2022 HELM article on 29 November:
+  https://crfm.stanford.edu/2022/11/17/helm.html . The live landing page at
+  https://crfm.stanford.edu/helm/ returned no readable lines in the source
+  reader. Current suites, dates, model coverage and results remain unverified.
+  This limitation does not establish that the site is unavailable.
+- Round 8 read the diffusion papers on 29 November, including their HTML v2
+  methods: https://arxiv.org/abs/2006.11239 and
+  https://arxiv.org/abs/2112.10752 . The correction describes an architectural
+  example, not every image model. No generation exercise or model call ran.
+
+These were partial editorial inspections. Earlier review dates and fingerprints
+remain unchanged. In-date status does not establish factual accuracy. Browser
+and unit checks do not establish learner comprehension, screen-reader usability,
+live authentication, hardware acceptance, spend enforcement, network separation,
+security accreditation or deployment approval.
+
+### Remaining work and owner decisions
+
+There is no remaining work in this bounded queue and no decision needed to
+finish it. A later, separately scoped review can address the following debt:
+
+- Complete a full source and exercise review of AI basics, context and the
+  programme guide before updating their dates or fingerprints. Include related
+  diagrams and interactions, which lesson fingerprints do not fully cover.
+- Inspect HELM's current methodology and results with a reader that exposes
+  them adequately. Keep the resource unreviewed until that inspection succeeds.
+- Investigate the fixture cleanup ResourceWarning without suppressing it or
+  weakening tests. It did not fail this round's suite.
+- The owner still needs to assign deployment and support roles and arrange
+  learner, accessibility, pinned-tool, hardware and network acceptance described
+  in docs/REVIEW.md and DEPLOYMENT.md before any departmental distribution.
+  Those gates require separate authority and are outside this review.
+
+No unrelated edits appeared before the handover edit. No learner data,
+credentials or existing browser profiles were inspected. Tests used fake
+fixtures and temporary data roots. Public-only, NO OFFICIAL and NEVER
+government-network or government-account boundaries remain. No installs,
+upgrades, model calls, paid calls, account connections, image generation,
+deployment, network controls, remotes, runner or schedule changes occurred.
+This round ends after the checked handover commit and its push attempt.

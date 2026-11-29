@@ -1,5 +1,11 @@
 # Changes
 
+## 29 November 2026 — weekend handover complete
+
+- Completed the review queue with a handover of commits, checks, source
+  limitations and remaining editorial and acceptance work. Prepared on Sunday
+  for Monday; no lesson, application behaviour or review metadata changed.
+
 ## 29 November 2026 — qualify image-generation mechanics
 
 - AI basics replaces its one-pass image-generation claim with a cited example
