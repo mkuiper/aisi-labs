@@ -153,9 +153,21 @@ try{
   assert.equal(await evaluate('document.querySelector("#first-session-link").getAttribute("aria-current")'),'page');
   assert(await evaluate('document.querySelector(".session-offline").textContent.includes("not AI-generated work")'));
   await screenshot('first-session-desktop');await noOverflow('first session');
-  await go('#learn/web-chat');
+  const offlineChatStart=requests.length;
+  await click('a[href="#first-session/chat"]');
+  await noOverflow('offline chatbot starting route');
+  await screenshot('first-session-offline-chat');
+  await click('#start-chat a[href="#learn/web-chat"]');
   assert.equal(await evaluate('document.querySelectorAll(".practice-exercise").length'),1);
   assert(await evaluate('document.querySelector(".practice-exercise").textContent.includes("fictional")'));
+  await click('.practice-exercise summary');
+  assert.equal(await evaluate('document.querySelector(".practice-exercise details").open'),true);
+  assert.equal(await evaluate('data.acknowledged'),false);
+  assert.deepEqual(
+    requests.slice(offlineChatStart).filter(request=>request.method!=='GET'||!request.url.startsWith(url+'/logos/')),
+    [],
+    'Offline chatbot practice only loads bundled logos'
+  );
   assert(await evaluate(`(()=>{const rgb=s=>s.match(/\\d+/g).slice(0,3).map(Number);const lum=c=>{const v=c/255;return v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4};const light=c=>rgb(c).reduce((sum,v,i)=>sum+lum(v)*[0.2126,0.7152,0.0722][i],0);const text=light(getComputedStyle(document.querySelector('#practice-copy-status')).color);const bg=light(getComputedStyle(document.querySelector('.practice-exercise')).backgroundColor);return (Math.max(text,bg)+0.05)/(Math.min(text,bg)+0.05)>=4.5})()`),'Practice guidance meets normal-text contrast');
   await evaluate(`Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>window.copiedPractice=text}})`);
   await click('[data-copy-practice]');
@@ -960,6 +972,8 @@ try{
   await screenshot('configuration-provider-mobile',false);
   await click('[data-key-console=google]');await noOverflow('key console confirmation small phone');await click('[data-close]');
   await go('#configuration');await evaluate('window.scrollTo(0,0)');await screenshot('configuration-mobile',false);
+  await go('#first-session/chat');await noOverflow('offline chatbot route small phone');
+  await screenshot('first-session-offline-chat-mobile',false);
   await go('#first-session/desktop');await noOverflow('first session small phone');
   await evaluate('document.querySelector(".starting-command-guide summary").focus()');
   await cdp('Input.dispatchKeyEvent',{type:'keyDown',key:' ',code:'Space',windowsVirtualKeyCode:32});

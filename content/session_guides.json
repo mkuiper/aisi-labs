@@ -22,14 +22,14 @@
       {
         "id": "chat",
         "title": "Try a chatbot",
-        "subtitle": "For a first conversation with AI. No terminal or project setup.",
-        "body": "Start with a fictional invitation, then try making a hobby-club notice clear, comparing event notices or checking a repair-cafe survey summary. Each activity supplies its facts, prompt and an offline example; no coding is needed.",
+        "subtitle": "Check a sample answer offline. Try a live chat if you have access.",
+        "body": "Start with a fictional community-garden invitation. Practise spotting a detail that the answer added without evidence. You can finish this exercise without signing in or writing code.",
         "steps": [
-          "Open the chatbot exercise and read the supplied facts.",
-          "If a permitted learning account is ready, choose a chatbot from Web & media. Check account settings and costs before pasting the exercise prompt; do not connect other accounts or files.",
-          "Compare the reply with the supplied facts. Ask for one correction and check whether it fixed the problem."
+          "Open the chatbot exercise, read Supplied facts, then find No account needed: review this example.",
+          "Compare the sample invitation with the facts. Pick one detail to fix and say what you would ask the chatbot to change. Open Compare your review with the explanation to check your reasoning.",
+          "If you want to try a live chat and have a permitted learning account on the designated learning network, check settings and costs before pasting the supplied prompt. Compare the reply with the same facts. Keep other accounts and files disconnected."
         ],
-        "check": "You can point to a supported fact, an unsupported addition and a useful follow-up request.",
+        "check": "You can point to one detail that matches the facts, one that has no support and a specific correction to request.",
         "links": [
           [
             "Open the chatbot exercise",

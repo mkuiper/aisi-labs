@@ -1,5 +1,10 @@
 # Changes
 
+## 4 December 2026 — chatbot practice starts offline
+
+- Getting started leads learners through checking a fictional invitation
+  against supplied facts. Live chat is optional after the comparison.
+
 ## 29 November 2026 — weekend handover complete
 
 - Completed the review queue with a handover of commits, checks, source

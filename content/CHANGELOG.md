@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-12-04 — a complete offline chatbot first step
+
+- The Getting started chatbot route and linked lesson put the sample,
+  source facts and explanation first. Learners can identify and suggest a
+  correction before deciding whether to try a live chat.
+- Inspected the local guide, supporting lesson and browser flow. Incremented
+  the guide, lesson and programme revisions and retained earlier review dates and
+  fingerprints. Provider documentation and live access were outside this pass.
+
 ## 2026-11-29 — weekend review handover
 
 - Completed queue item 9 in docs/WEEKEND_REVIEW_2026-11-27.md, prepared on

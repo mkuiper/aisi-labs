@@ -12,10 +12,11 @@ The audience includes people new to terminals and coding, as well as experienced
 
 Getting started offers three optional beginner routes: try a chatbot, learn
 the desktop, or build a first project. The first two need no coding experience;
-the chatbot example and desktop simulation can be reviewed without an account.
-The chatbot prompt can be copied for manual use; the hub does not submit it to a
-provider. Omarchy help offers offline desktop guidance; facilitators must check
-shortcuts on the learning image. Questions are optional and unscored. Finish
+the chatbot route starts by checking a fictional invitation against supplied
+facts, and the desktop simulation runs without an account.
+Learners who choose live practice copy and paste the prompt themselves.
+Omarchy help offers offline desktop guidance. Facilitators must check shortcuts
+on the learning image. Questions are optional and unscored. Finish
 session supports manual handover but cannot certify logout or device readiness.
 The improvement schedule proposes pilot and deployment gates; it does not
 approve dates or schedule work.

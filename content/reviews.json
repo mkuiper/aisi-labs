@@ -70,7 +70,7 @@
     "notes": "Reviewed 2026-11-15: re-read the lesson, cloud diagram, scenario question and option_feedback. Opened the Google machine-learning glossary (inference and token), Ollama FAQ, Ollama cloud overview and Ollama cloud model names. Removed the claim that every model turn is encrypted HTTPS, a cached-input discount, and internal reasoning tokens. No price page, live account or model call."
   },
   "lesson:web-chat": {
-    "revision": 4,
+    "revision": 5,
     "reviewed_at": "2026-11-14",
     "review_after_days": 90,
     "sha256": "3cde7a7c0ba124f5d431771dcc7849ea14f706107766b45b5757b86a692fefef",
@@ -175,7 +175,7 @@
     "notes": "Reviewed 2026-11-13: inspected open-model field guide and comparison worksheet against OSI Open Source AI Definition 1.0, Hugging Face model-card/quantisation documentation and Ollama local/cloud documentation; no downloads or live inference. Public-only programme boundaries retained."
   },
   "doc:programme": {
-    "revision": 16,
+    "revision": 17,
     "reviewed_at": "2026-11-13",
     "review_after_days": 90,
     "sha256": "5fd6f6cc6c98e67ffb6dad559df0bc878c37e977f707e1a66a407ffcdc92d5c2",
@@ -336,7 +336,7 @@
     "notes": "Reviewed 2026-11-13: re-inspected official Omarchy hotkeys/navigation/Windows-Mac transition docs, 4.0.4-1 baseline notes, priority window controls (Super+F, Super+W) and authored practice. No real keyboard actions, locking, closure or hardware acceptance. Recheck on each image release."
   },
   "guide:first-session": {
-    "revision": 4,
+    "revision": 5,
     "reviewed_at": "2026-11-13",
     "review_after_days": 90,
     "sha256": "568da73912f4c4c3af72ea3138239e82100dffe7c78001bf0f7cd842ba139bb1",

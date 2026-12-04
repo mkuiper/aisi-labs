@@ -1,0 +1,79 @@
+# December learning review
+
+The review is for Australian government staff who are new to AI or have limited
+access to it. Each round takes one learner task and makes at most two small,
+related improvements. A fictional situation, a specific decision and feedback
+that explains the decision are enough for an account-free activity.
+
+## Schedule
+
+The initial round was manual on 4 December. The local systemd user timer runs
+at 08:00 and 20:00 Canberra time from 5 to 14 December 2026 inclusive. The final
+slot is for the handover. The machine needs to be awake and online with the
+user manager and existing Codex sign-in available. Missed slots do not queue
+for catch-up. The review can start up to 45 minutes after a scheduled time and
+has a 75-minute limit.
+
+The worker uses a separate worktree from the one with the unfinished recursive
+self-improvement changes. The primary checkout stays on its current commit.
+The worker updates from the existing GitHub remote using fast-forward only,
+keeps a dated entry here, and runs the app checks before committing and pushing
+to `origin/main`. A failed push leaves the checked commit for retry. Dirty or
+divergent work is preserved for inspection.
+
+On the review machine:
+
+```sh
+systemctl --user list-timers aisi-december-review-202612.timer
+journalctl --user -u aisi-december-review-202612.service
+systemctl --user disable --now aisi-december-review-202612.timer
+systemctl --user stop aisi-december-review-202612.service
+```
+
+Use only public information, nothing OFFICIAL, and never use government
+networks or accounts. Test with temporary roots and fictional fixtures.
+Record source destinations, checks actually run and remaining limits.
+
+## Next topics
+
+- Follow the offline route from Getting started through prompting, context and
+  checking. Check whether learners can use the same review habit in each case.
+- Review introductory model terms and one glossary journey. Look for terms used
+  before they are explained and checks that depend on jargon.
+- Try getting started, search and question feedback with the keyboard and a
+  narrow screen. Prioritise barriers that can be demonstrated.
+- Walk through what to do when a learning account or permitted tool is
+  unavailable. Check links and account-free alternatives.
+- Review the first-project brief, expected result and one observable check.
+  Use the public starter without launching an agent.
+- Tackle changed or due content from the offline inventory. Verify primary
+  sources before changing factual claims, leaving source gaps explicit.
+- Walk through Finish session from the perspective of someone sharing the
+  device. Check that local actions and manual sign-out are clear.
+
+## 4 December — an offline first chatbot exercise
+
+The Getting started chatbot route previously made the online option the second
+step. The revised route asks learners to compare an authored invitation with
+its facts, identify a detail to correct and compare their reasoning with the
+explanation. Live chat is an optional follow-up using the same facts.
+The systemd-launched Codex pilot spotted that the linked lesson still put the
+live step before comparison. The lesson now uses the same sequence as the guide.
+
+Inspected the getting-started guide, web-chat lesson and its browser path.
+The browser check follows the route before acknowledgement and opens the
+explanation. The only requests are for bundled logos. The editorial audit
+shows 49 in-date, five changed and one unreviewed record. Earlier review dates
+and hashes remain for the guide, lesson and programme.
+
+Verification uses the Omarchy host, 80 unit and HTTP tests, JavaScript syntax
+checks and isolated Chromium smoke. The existing fixture HTTP 404 cleanup
+warning occurred. Novice comprehension and live learner access remain open.
+
+Setup checked the existing GitHub remote and OpenAI's
+[Codex non-interactive mode](https://learn.chatgpt.com/docs/non-interactive-mode)
+and [scheduled tasks](https://learn.chatgpt.com/docs/automations?surface=app)
+documentation. The pilot completed using the installed Codex CLI and existing
+ChatGPT sign-in. This verified one worker invocation, separately from app tests.
+Systemd validated the two user units and listed the first timed run at 08:00
+on 5 December. The calendar lists 20 slots and ends at 20:00 on 14 December.

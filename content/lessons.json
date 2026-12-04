@@ -197,7 +197,7 @@
         "The website is the interface. One or more models generate the response. Search, file analysis and other tools depend on the product and account. Some browser assistants can also take actions or complete multi-step tasks. A chat window does not mean the system is only chatting."
       ],
       [
-        "Start without connecting anything",
+        "Before an optional live chat",
         "Use a dedicated learning account on the separate learning network. Do not connect government accounts, email, drives, calendars or internal services. Labs does not sign you in, send your API keys or upload your projects when you open a link. The external site can use its own existing browser cookies and login."
       ],
       [
@@ -247,9 +247,9 @@
       "facts": "The community garden opens on Saturday, from 10 am to noon. Entry is free. No address, booking arrangements or facilities have been supplied.",
       "prompt": "Use only these fictional public practice facts. Write an invitation of no more than 50 words. Do not invent missing details. After the invitation, list questions for the organiser separately. Facts: The community garden opens on Saturday, from 10 am to noon. Entry is free. No address, booking arrangements or facilities have been supplied.",
       "steps": [
-        "Read the fictional facts and note what the invitation must keep. With no account, review the flawed sample below.",
-        "For an optional live try, check the learning account, network and cost first. Paste this prompt into a Web & media chatbot yourself. Do not connect files, drives or accounts.",
-        "Compare the reply with the facts. If you ask for one correction, check that revision yourself."
+        "Read the fictional facts, then compare them with the sample invitation below. Which details can you confirm?",
+        "Suggest one correction. Open Compare your review with the explanation to see what the sample added.",
+        "If you want to try a live chat, check the learning account, network and cost first. Paste the prompt yourself and compare the reply with the same facts. Keep files, drives and other accounts disconnected."
       ],
       "checks": [
         "Are Saturday, 10 am to noon and free entry correct?",

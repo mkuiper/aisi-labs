@@ -96,6 +96,8 @@ shows and focuses the selected route. Unknown path IDs leave the choices
 available. No path selection is stored.
 The desktop and chatbot offline activities do not require acknowledgement;
 project creation and external destinations retain their existing gates.
+The chatbot route uses the existing web-chat lesson for its offline comparison
+and presents live chat as an optional follow-up.
 The chatbot exercise copies only its authored practice prompt on explicit
 request; failure leaves the prompt selectable. The web directory links back to
 the exercise and never sends the prompt to a provider. The home page labels the
