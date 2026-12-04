@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-05 — check a survey claim offline
+
+- Revised the repair-cafe exercise steps so learners can correct a percentage,
+  name the group it describes and check claims about unmeasured outcomes before
+  opening the explanation. The optional chatbot reuses the same checks.
+- Inspected the fictional evidence, sample and explanation in `catalogue.py`
+  on 5 December. Incremented `lesson:checking` to revision 6 and retained its
+  earlier source date and fingerprint. Provider material and live access were
+  outside this wording pass.
+
 ## 2026-12-04 — a complete offline chatbot first step
 
 - The Getting started chatbot route and linked lesson put the sample,

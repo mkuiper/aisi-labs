@@ -1,5 +1,10 @@
 # Changes
 
+## 5 December 2026 — practise checking a percentage offline
+
+- The Checking outputs and evidence lesson asks learners to correct a fictional
+  survey claim and identify who the percentage describes using supplied facts.
+
 ## 4 December 2026 — chatbot practice starts offline
 
 - Getting started leads learners through checking a fictional invitation

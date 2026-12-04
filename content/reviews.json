@@ -35,7 +35,7 @@
     "notes": "Reviewed 2026-11-24 after the 2026-11-23 option_feedback wording pass: re-read the full lesson, deeper-detail notes, question and all option_feedback against the MCP introduction (open-source standard for connecting AI applications to external systems), MCP architecture (tools, resources and prompts; JSON-RPC 2.0; stdio and Streamable HTTP; a server is a program; docs now versioned 2026-07-28 and stateless, which no lesson claim contradicts), MCP security best practices (local servers are downloaded binaries run with the client's privileges; consent and sandboxing) and the Agent Skills overview (folder with SKILL.md plus optional scripts, references and templates; name and description loaded first). Inspected the first-steps lab brief. Text unchanged this review. 'Read the file and any scripts first' and 'does not add permissions' are Labs advice, not source claims. No MCP server was added and no model was called."
   },
   "lesson:checking": {
-    "revision": 5,
+    "revision": 6,
     "reviewed_at": "2026-11-13",
     "review_after_days": 90,
     "sha256": "07de7e9c1b5dee9c3fe884f2ea2b8734f4f4223f806224228e1adbaa2dad1138",

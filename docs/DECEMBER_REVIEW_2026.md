@@ -77,3 +77,27 @@ documentation. The pilot completed using the installed Codex CLI and existing
 ChatGPT sign-in. This verified one worker invocation, separately from app tests.
 Systemd validated the two user units and listed the first timed run at 08:00
 on 5 December. The calendar lists 20 slots and ends at 20:00 on 14 December.
+
+## 5 December 2026, 08:00 AEDT — check a survey claim with supplied evidence
+
+Inspected the Getting started chatbot route and the authored web-chat,
+prompting, context and checking exercises and their links in
+`content/session_guides.json`, `content/lessons.json` and `catalogue.py`.
+Read the shared renderer in `web/app.js` and related smoke checks on 5 December.
+No external sources were opened. The checking exercise put the optional live
+step before the evidence comparison in its numbered steps. Learners can now
+correct 80% to 60% of the 20 respondents, check claims about skills and savings
+against the fictional evidence, and reveal a worked answer before trying a
+chatbot. The reflection asks why “all visitors” still overstates the corrected
+result. Revision 6 retains the 13 November source review date and fingerprint.
+
+The offline inventory moved from 49 in-date, five changed and one unreviewed
+to 48 in-date, six changed and one unreviewed. The changed records cover
+Getting started, context, checking, AI basics, web-chat and the programme.
+HELM remains unreviewed. The 24 content tests, four JavaScript syntax checks,
+fictional survey arithmetic check and diff whitespace check passed. Full
+unit/HTTP discovery reported 69 tests with three socket permission errors.
+Browser smoke stopped at hub startup. A separate launch with a temporary
+state root confirmed the sandbox refused creation of the loopback socket.
+Browser layout, novice comprehension and live learner access remain
+unverified in this round.

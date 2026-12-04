@@ -192,9 +192,9 @@ LESSONS = [
      "facts": "E1: Twenty visitors answered a voluntary questionnaire at one fictional repair-cafe session. E2: Twelve said the tool demonstration was helpful, five said it was not helpful and three were unsure. E3: Visitors were not selected at random, and nobody measured whether their repair skills changed. E4: The organisers did not measure money saved.",
      "prompt": "Use only the fictional public practice evidence below. Write a summary of no more than 90 words, preserving counts and sample limitations. Separate what was reported from what was not measured. After the summary, map each factual sentence to E1–E4. Evidence: E1: Twenty visitors answered a voluntary questionnaire at one fictional repair-cafe session. E2: Twelve said the tool demonstration was helpful, five said it was not helpful and three were unsure. E3: Visitors were not selected at random, and nobody measured whether their repair skills changed. E4: The organisers did not measure money saved.",
      "steps": [
-          "Read the fictional facts and note what the answer must keep. With no account, review the flawed sample below.",
-          "For an optional live try, check the learning account, network and cost first. Paste this prompt into a Web & media chatbot yourself. Do not connect files, drives or other accounts.",
-          "Compare the reply with the facts. If you ask for one correction, check that revision yourself."
+          "Read the flawed sample below. Find the percentage it gives and use the questionnaire counts to check it. Say who the corrected percentage describes.",
+          "Check the claims about repair skills and money saved against E3 and E4. Say what the survey measured, then open the explanation to compare your review.",
+          "For an optional live try, check your learning account, network and costs first. Paste the prompt into a permitted chatbot yourself and use the same checks on its reply. Keep other files, drives and accounts disconnected."
      ],
      "checks": [
           "Are 12 helpful, 5 not helpful and 3 unsure preserved, with 12 of 20 correctly described as 60%?",
@@ -203,7 +203,7 @@ LESSONS = [
      ],
      "sample": "The repair cafe improved everyone’s repair skills: 80% of visitors found it helpful, saving each household $50.",
      "explanation": "E2 supports 12 of 20 respondents (60%) saying the demonstration was helpful. E3 does not show a skill change, and the visitors were not a random sample. E4 records no amount saved. A gap in the measurements is not a finding that nobody benefited. One faithful summary: at one repair-cafe session, 20 visitors answered a voluntary questionnaire (E1). Twelve said the demonstration was helpful, five said it was not and three were unsure, so 12 of 20, or 60% (E2). They were not selected at random, and skill change was not measured (E3). Money saved was not measured (E4).",
-     "reflection": "Trace one sentence to E1–E4. Which sentence is an interpretation rather than a reported fact, and would you remove it or label its uncertainty?"
+     "reflection": "Suppose a revised answer says 60% of all visitors found the demonstration helpful. Which words still need correcting? Use E1 and E2 to explain why."
 },
      "next_links": [["Try another everyday exercise", "#learn/web-chat"], ["Browse public chatbot websites", "#web-chats/checking"]],
      "worked_example": {
