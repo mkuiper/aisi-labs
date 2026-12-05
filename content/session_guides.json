@@ -175,7 +175,7 @@
       {
         "id": "accounts",
         "title": "Sign out of external accounts",
-        "body": "Sign out of any learning websites and native tools you used, following the local shared-device procedure. Check the actual service or tool rather than assuming a closed window ended the login. Labs cannot inspect or verify those sign-outs, browser cookies or tool credential stores.",
+        "body": "Sign out of each learning website or desktop tool you signed into, following the local shared-device procedure. Check the sign-in status in each service or tool. If you cannot tell whether it signed you out, ask the facilitator before handing over the laptop. Practise without an account: in a fictional handover, Sam sees zero keys in Labs and closes the browser window after using a signed-in learning website. What does Sam still need to check? Sam needs to verify sign-out in the learning website. The key count only covers keys held by Labs, and closing a window can leave a website signed in.",
         "links": []
       },
       {

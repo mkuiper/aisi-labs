@@ -1,5 +1,10 @@
 # Changes
 
+## 6 December 2026 — practise a shared-device handover check
+
+- Finish session asks learners to identify where to verify website sign-out
+  in a fictional handover. The check is available without signing into a service.
+
 ## 5 December 2026 — check a first-project preview offline
 
 - The first-project route starts with a comparison of the fictional starter

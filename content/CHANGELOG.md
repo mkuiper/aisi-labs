@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-06 — practise checking sign-out before handover
+
+- Finish session uses a fictional handover to help learners decide what still
+  needs checking after seeing zero Labs-held keys and closing a browser window.
+  The question and answer are available without an account.
+- Inspected the local guide, renderer, key status and forget implementation, and
+  shared-device guidance on 6 December. Revision 3 of `guide:finish-session`
+  retains its earlier review date and fingerprint. No external sources or real
+  account sign-outs were checked.
+
 ## 2026-12-05 — compare the first-project preview with its brief
 
 - The Getting started build route asks learners to check the fictional library

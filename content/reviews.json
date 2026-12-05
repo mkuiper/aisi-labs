@@ -343,7 +343,7 @@
     "notes": "Reviewed 2026-11-13: inspected Getting started guide, three beginner routes (chat, desktop, build), everyday exercise links, command-walkthrough disclosure, offline fallback and programme boundaries against web/session.js and catalogue.py. No live learner timing pilot or model call."
   },
   "guide:finish-session": {
-    "revision": 2,
+    "revision": 3,
     "reviewed_at": "2026-11-13",
     "review_after_days": 90,
     "sha256": "3175bdbcd1ad20bf6cb0c33d2768fddd496c2e3d5e254a7568d10b37c27710c4",

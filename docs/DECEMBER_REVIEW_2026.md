@@ -127,3 +127,28 @@ A separate temporary-root
 startup probe confirmed the sandbox refused loopback socket creation.
 The native file opening, browser layout and novice comprehension still need
 verification on the learning device.
+
+## 6 December 2026, 08:00 AEDT — verify sign-out before sharing a laptop
+
+Finish session now asks learners what to check when a fictional learner sees
+zero Labs-held keys and closes a browser window after using a signed-in learning
+website. They can answer and compare with the explanation without an account.
+The real checklist asks learners to check sign-in status in each service or
+tool and ask the facilitator before handover if they cannot verify it.
+
+On 6 December, inspected the authored guide in `content/session_guides.json`,
+the status display and checklist in `web/session.js`, key status and forgetting
+in `configuration.py` and `server.py`, the shared-device and credential guidance
+in `docs/DEPLOYMENT.md` and `docs/CREDENTIALS.md`, and the existing handover
+smoke checks. No external sources were opened. This wording pass increments
+the guide to revision 3 and retains its 13 November source review date and
+fingerprint.
+
+The inventory moved from 48 in-date, six changed and one unreviewed to 47
+in-date, seven changed and one unreviewed. HELM remains unreviewed. All 80
+unit and HTTP tests passed, with the HTTP 404 cleanup warning. Four JavaScript
+syntax checks and a local renderer check using fictional content passed.
+The isolated browser smoke suite stopped at startup. A separate temporary-root
+hub launch reported a permission error creating the loopback socket, and an
+isolated Chromium launch reported a socket-option permission error. Browser
+layout, novice comprehension and actual sign-out remain unverified.
