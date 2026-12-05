@@ -1,5 +1,11 @@
 # Changes
 
+## 5 December 2026 — check a first-project preview offline
+
+- The first-project route starts with a comparison of the fictional starter
+  webpage and its brief. Learners can name a specific correction before using
+  an editor or coding agent.
+
 ## 5 December 2026 — practise checking a percentage offline
 
 - The Checking outputs and evidence lesson asks learners to correct a fictional

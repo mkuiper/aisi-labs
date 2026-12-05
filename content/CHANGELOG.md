@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-05 — compare the first-project preview with its brief
+
+- The Getting started build route asks learners to check the fictional library
+  starter’s Activities section against its brief. The check identifies the
+  placeholder and names the three required activities. Editing is optional.
+- Inspected the local guide, project instructions, starter brief and HTML, and
+  preview action on 5 December. Revision 6 of `guide:first-session` retains its
+  earlier source date and fingerprint. No external sources or tools were used
+  for the exercise.
+
 ## 2026-12-05 — check a survey claim offline
 
 - Revised the repair-cafe exercise steps so learners can correct a percentage,

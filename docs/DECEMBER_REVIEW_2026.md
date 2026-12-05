@@ -101,3 +101,29 @@ Browser smoke stopped at hub startup. A separate launch with a temporary
 state root confirmed the sandbox refused creation of the loopback socket.
 Browser layout, novice comprehension and live learner access remain
 unverified in this round.
+
+## 5 December 2026, 20:00 AEDT — check the first-project preview against its brief
+
+The Getting started build route now gives learners a check they can finish
+without an account, coding or an agent. After acknowledging the rules, they
+create a fresh fictional library project, read its brief and compare it with
+the local preview. The time is visible, but the Activities section contains a
+placeholder. Learners can name the three missing activities and compare their
+answer with the guide. Editing the webpage is optional.
+
+On 5 December, inspected the build route in `content/session_guides.json`,
+the first-project lab in `catalogue.py`, the authored brief and starter HTML
+in `templates.py`, and the guide and preview path in `web/session.js`,
+`web/app.js` and `server.py`. No external pages were opened. This wording
+pass increments the guide to revision 6 and retains its 13 November source
+review date and fingerprint.
+
+The before-and-after offline inventories each reported 48 in-date, six
+changed and one unreviewed record. HELM remains unreviewed. All 24 content
+tests, four JavaScript syntax checks and a local fixture comparison passed.
+Full unit/HTTP discovery reported 69 tests and three socket permission errors.
+Browser smoke was attempted with temporary state and stopped without a result.
+A separate temporary-root
+startup probe confirmed the sandbox refused loopback socket creation.
+The native file opening, browser layout and novice comprehension still need
+verification on the learning device.

@@ -78,14 +78,14 @@
       {
         "id": "build",
         "title": "Build your first project",
-        "subtitle": "For learners ready to use a coding agent. Tool setup required.",
-        "body": "A coding agent can change files and run tools. Ask which agent is prepared for this device, how to sign in and what spending limits apply. A detected command alone does not confirm readiness. Do not install software just to finish this route.",
+        "subtitle": "Check a starter webpage without an account or coding. Using an agent is optional.",
+        "body": "Start by checking an unfinished webpage for a fictional library event against its brief. A coding agent can change files and run tools. If you want to use one after the check, ask the facilitator which tool and learning account are permitted and what spending limits apply.",
         "steps": [
-          "Open Your first agent session and create a project. Read BRIEF.md, the text file describing what to make.",
-          "Choose the prepared agent in the project and paste the starter prompt inside the assistant, not at the shell prompt. Review actions before approving them.",
-          "Compare the resulting page with the brief. Try its controls and a narrow window, then ask for a specific correction if needed."
+          "Open the first-project exercise and create a fresh project after acknowledging the programme rules. Choose Open project files, then open BRIEF.md, the text file describing what the page should show.",
+          "Choose Open page preview to see index.html. Compare the Activities section with the brief. Which required activities can a visitor actually see? Say what needs to change, then compare your answer with What to check below.",
+          "After the check, you can stop here or follow the lab’s instructions to edit the page by hand or with a permitted agent on the designated learning network. Review actions before approving them. Preview any edits and repeat the same check."
         ],
-        "check": "You can find your project, demonstrate one check and explain a limitation of the result.",
+        "check": "The fresh preview shows Saturday, 2 pm to 4 pm, but the Activities section has only a placeholder. A specific correction is to show the paper map table, quiet reading corner and five-minute look at a public website, with no extra activities or invented address.",
         "links": [
           [
             "Open the first-project exercise",
@@ -104,7 +104,7 @@
     ],
     "offline": {
       "title": "No account or internet? You can still practise",
-      "body": "Use the desktop route, read AI basics or review the chatbot exercise’s authored sample. These are offline learning activities, not AI-generated work. You can also create the first-project starter and inspect its brief without opening an agent. Do not try to bypass missing accounts or network restrictions.",
+      "body": "Use the desktop route, read AI basics or review the chatbot exercise’s authored sample. These are offline learning activities, not AI-generated work. The first-project route also lets you compare a local starter webpage with its brief without opening an agent. Do not try to bypass missing accounts or network restrictions.",
       "links": [
         [
           "Review the chatbot example",

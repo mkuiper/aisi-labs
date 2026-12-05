@@ -336,7 +336,7 @@
     "notes": "Reviewed 2026-11-13: re-inspected official Omarchy hotkeys/navigation/Windows-Mac transition docs, 4.0.4-1 baseline notes, priority window controls (Super+F, Super+W) and authored practice. No real keyboard actions, locking, closure or hardware acceptance. Recheck on each image release."
   },
   "guide:first-session": {
-    "revision": 5,
+    "revision": 6,
     "reviewed_at": "2026-11-13",
     "review_after_days": 90,
     "sha256": "568da73912f4c4c3af72ea3138239e82100dffe7c78001bf0f7cd842ba139bb1",
