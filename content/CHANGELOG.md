@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-12-06 — distinguish context from training
+
+- AI basics uses a fictional library notice to check what a reply can show
+  about the context for one request. Learners can compare feedback for all
+  three answers and open the Training glossary entry directly.
+- Inspected the local lesson, glossary, renderer and browser checks on
+  6 December. Revision 6 retains the earlier source date and fingerprint.
+  No external pages or live services were checked.
+
 ## 2026-12-06 — practise checking sign-out before handover
 
 - Finish session uses a fictional handover to help learners decide what still

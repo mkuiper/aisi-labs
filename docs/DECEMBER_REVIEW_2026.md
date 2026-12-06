@@ -152,3 +152,25 @@ The isolated browser smoke suite stopped at startup. A separate temporary-root
 hub launch reported a permission error creating the loopback socket, and an
 isolated Chromium launch reported a socket-option permission error. Browser
 layout, novice comprehension and actual sign-out remain unverified.
+
+## 6 December 2026, 20:00 AEDT — distinguish context from training
+
+AI basics now uses a fictional library notice to help learners explain why
+a chatbot can repeat a supplied start time without changing the model’s learned
+numbers. Learners can compare all three answers and follow a direct link to
+the Training glossary entry. The exercise requires no account.
+
+On 6 December, inspected the lesson and glossary in `content/lessons.json`,
+the diagram, quiz and glossary route in `web/app.js`, and the existing browser
+checks in `scripts/smoke.mjs`. No external sources were opened. The wording
+pass increments `lesson:ai-basics` to revision 6 and retains its 14 November
+source review date and fingerprint.
+
+The offline inventory still reports 47 in-date, seven changed and one
+unreviewed record. HELM remains unreviewed. All 24 content tests, four
+JavaScript syntax checks, a local quiz and glossary-link data check, and the
+diff whitespace check passed. Full unit/HTTP discovery reported 69 tests
+and three socket permission errors. The isolated browser smoke command
+produced no result and was stopped. A separate probe confirmed the sandbox
+refused socket creation. Browser navigation, narrow layout and novice
+comprehension remain unverified in this round.

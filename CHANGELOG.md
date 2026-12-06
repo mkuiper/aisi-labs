@@ -1,5 +1,10 @@
 # Changes
 
+## 6 December 2026 — practise distinguishing context from training
+
+- AI basics uses a fictional chat to check what a reply can show about one
+  request, with feedback and a direct link to the Training glossary entry.
+
 ## 6 December 2026 — practise a shared-device handover check
 
 - Finish session asks learners to identify where to verify website sign-out

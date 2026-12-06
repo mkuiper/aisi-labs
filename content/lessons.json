@@ -41,17 +41,17 @@
       ]
     ],
     "takeaway": "Give a small task, supply the relevant facts and check the result. A useful reply is not proof that every statement is true.",
-    "question": "You supply a fictional notice saying entry is free. The draft adds that registration is required, although your notice says nothing about registration. What is the best next step?",
+    "question": "In a fictional chat, you give a chatbot a library notice that says the book sale starts at 10 am. Its reply uses 10 am. What can you conclude from this reply?",
     "options": [
-      "Ask for a citation supporting registration, then accept the reply if it provides a link.",
-      "Ask it to remove the unsupported condition and list registration as something to confirm.",
-      "Repeat the request in a fresh chat and use the wording that appears most often."
+      "The notice changed the model’s learned numbers.",
+      "The reply can use the notice as context for this request.",
+      "A separate chat will have the same notice available."
     ],
     "correct": 1,
     "option_feedback": [
-      "A link still needs checking and may refer to a different event. In this source-only task, a missing detail should not become a condition of entry.",
-      "This keeps the draft within its evidence and makes the gap explicit. Check the revised wording yourself; the correction request is not verification.",
-      "Repeated wording can reflect a common pattern rather than a supported fact. Compare the claim with the supplied notice, not its frequency."
+      "The time was in the supplied notice. The model can use that information for a reply without changing its learned numbers.",
+      "The notice supplies the time for this reply. You can check it by comparing the reply with the notice.",
+      "The notice was supplied in this chat. If you need the time in a separate chat, supply the public notice again and check the reply."
     ],
     "sources": [
       [
@@ -89,8 +89,8 @@
         "#learn/web-chat"
       ],
       [
-        "Look up a term",
-        "#glossary"
+        "Review training in the glossary",
+        "#glossary/training"
       ]
     ],
     "glossary": [
@@ -179,7 +179,7 @@
         "lesson": "open-models"
       }
     ],
-    "feedback": "This keeps the draft within its evidence and makes the gap explicit. Check the revised wording yourself; the correction request is not verification."
+    "feedback": "The notice supplies the time for this reply. You can check it by comparing the reply with the notice."
   },
   {
     "id": "web-chat",

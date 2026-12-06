@@ -144,7 +144,7 @@ class ContentTests(unittest.TestCase):
                 self.assertIn('Authored public practice', lesson['worked_example']['context'])
             for label, destination in lesson.get('next_links', []):
                 self.assertTrue(label)
-                self.assertIn(destination, {'#glossary','#web-chats','#finish-session'} | {'#learn/'+item['id'] for item in LESSONS} | {'#lab/'+lab['id'] for lab in LABS} | {'#web-chats/'+item['id'] for item in LESSONS if item.get('exercise')} | {'#web-tool/'+chat['id'] for chat in WEB_CHATS})
+                self.assertIn(destination, {'#glossary','#web-chats','#finish-session'} | {'#glossary/'+term['id'] for term in terms} | {'#learn/'+item['id'] for item in LESSONS} | {'#lab/'+lab['id'] for lab in LABS} | {'#web-chats/'+item['id'] for item in LESSONS if item.get('exercise')} | {'#web-tool/'+chat['id'] for chat in WEB_CHATS})
 
     def test_everyday_exercises_supply_complete_prompts_and_offline_review(self):
         for identifier in ['prompting', 'context', 'checking']:
