@@ -174,3 +174,27 @@ and three socket permission errors. The isolated browser smoke command
 produced no result and was stopped. A separate probe confirmed the sandbox
 refused socket creation. Browser navigation, narrow layout and novice
 comprehension remain unverified in this round.
+
+## 7 December 2026, 08:00 AEDT — finish chatbot practice without tool access
+
+The Getting started fallback now gives learners a concrete way to continue
+when a chatbot is unavailable or asks for a sign-in they cannot use. They can
+open the fictional invitation in Labs, name an unsupported detail such as
+online reservations, and compare their answer with the explanation. The
+exercise needs no account, internet connection or coding.
+
+On 7 December, inspected the fallback in `content/session_guides.json`, its
+renderer in `web/session.js`, and the supplied facts, sample and explanation
+in `content/lessons.json` and `web/app.js`. Also inspected the existing
+offline route smoke checks in `scripts/smoke.mjs`. No external sources were
+opened. This wording pass increments `guide:first-session` to revision 7
+and retains its 13 November source review date and fingerprint.
+
+The offline inventory remained at 47 in-date, seven changed and one
+unreviewed record. HELM remains unreviewed. All 24 content tests, four
+JavaScript syntax checks, a local renderer and invitation evidence check,
+and the diff whitespace check passed. Full unit/HTTP discovery reported
+69 tests with three socket permission errors. Isolated browser smoke stopped
+at hub startup, and a separate temporary-root run confirmed that the sandbox
+refused loopback socket creation. Browser navigation, narrow layout and
+novice comprehension remain unverified.

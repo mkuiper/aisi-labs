@@ -104,10 +104,10 @@
     ],
     "offline": {
       "title": "No account or internet? You can still practise",
-      "body": "Use the desktop route, read AI basics or review the chatbot exercise’s authored sample. These are offline learning activities, not AI-generated work. The first-project route also lets you compare a local starter webpage with its brief without opening an agent. Do not try to bypass missing accounts or network restrictions.",
+      "body": "If a chatbot asks you to sign in and you do not have a permitted learning account, or the tool is unavailable, stay in Labs. Open the chatbot example below. Compare the sample invitation with Supplied facts, name one detail you would remove, then open Compare your review with the explanation. That completes the exercise without a chatbot, account or internet connection. The sample is authored for learning, not AI-generated work.",
       "links": [
         [
-          "Review the chatbot example",
+          "Check the sample invitation offline",
           "#learn/web-chat"
         ],
         [

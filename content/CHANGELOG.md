@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-12-07 — finish chatbot practice when access is unavailable
+
+- The Getting started fallback leads directly to the fictional invitation,
+  where learners can identify an unsupported detail and check their answer.
+- Inspected the guide, its renderer and the authored chatbot exercise on
+  7 December. Revision 7 of `guide:first-session` retains the 13 November
+  source review date and fingerprint. No external pages or live services
+  were checked.
+
 ## 2026-12-06 — distinguish context from training
 
 - AI basics uses a fictional library notice to check what a reply can show

@@ -1,5 +1,10 @@
 # Changes
 
+## 7 December 2026 — finish chatbot practice when access is unavailable
+
+- Getting started points learners to an offline invitation check and its
+  explanation when they cannot use a chatbot or a permitted learning account.
+
 ## 6 December 2026 — practise distinguishing context from training
 
 - AI basics uses a fictional chat to check what a reply can show about one
