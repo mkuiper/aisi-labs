@@ -1,5 +1,10 @@
 # Changes
 
+## 7 December 2026 — submit search from the header
+
+- Use the visible Search button to find offline lessons, guides or tools by
+  touch, pointer or keyboard.
+
 ## 7 December 2026 — finish chatbot practice when access is unavailable
 
 - Getting started points learners to an offline invitation check and its

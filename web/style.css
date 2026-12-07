@@ -87,6 +87,7 @@ body .programme-banner,body .programme-banner strong{font-size:12px;color:#674b2
 
 /* Offline desktop orientation. Keyboard labels are text, never active shortcuts. */
 .topbar{flex-wrap:wrap}
+#search-form .btn{flex-shrink:0;padding:6px 10px}
 .desktop-help-link{flex-shrink:0;white-space:nowrap}
 .desktop-help-link[aria-current="page"]{border-color:var(--green);background:#e9eddf}
 .desktop-help{max-width:960px;margin:auto}

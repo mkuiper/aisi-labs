@@ -198,3 +198,26 @@ and the diff whitespace check passed. Full unit/HTTP discovery reported
 at hub startup, and a separate temporary-root run confirmed that the sandbox
 refused loopback socket creation. Browser navigation, narrow layout and
 novice comprehension remain unverified.
+
+## 7 December 2026, 20:00 AEDT — find an offline lesson with the Search button
+
+The header search field previously relied on Enter. It now has a visible
+Search button, so learners can type “checking” and submit with touch, a
+pointer or the keyboard. The Checking result leads to a fictional survey
+exercise with evidence and a worked answer that learners can use without
+a tool account.
+
+On 7 December, inspected the header and styles in `web/index.html` and
+`web/style.css`, submission and result routing in `web/app.js`, the Checking
+exercise in `catalogue.py`, and existing search and narrow-screen coverage in
+`scripts/smoke.mjs`. Added a 320-pixel smoke check for keyboard submission,
+results focus and the Checking link. No external pages were opened.
+
+The offline inventory was identical before and after the interface edit,
+with 47 in-date, seven changed and one unreviewed record. HELM remains
+unreviewed. All 24 content tests, five JavaScript syntax checks, a local
+markup and lesson-data check, and the diff whitespace check passed. Full
+unit/HTTP discovery reported 69 tests with three socket permission errors.
+Isolated Chromium smoke stopped at hub startup. A separate temporary-root
+launch confirmed that the sandbox refused loopback socket creation. The
+keyboard flow, narrow layout and novice comprehension still need verification.

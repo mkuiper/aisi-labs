@@ -963,6 +963,16 @@ try{
   assert(await evaluate('document.querySelector("#omarchy-help-link").getBoundingClientRect().width>0'));
   await cdp('Emulation.setDeviceMetricsOverride',{width:320,height:740,deviceScaleFactor:1,mobile:false});
   await noOverflow('Omarchy help small phone');
+  await evaluate('document.querySelector("#search").focus()');
+  await cdp('Input.insertText',{text:'checking'});
+  await cdp('Input.dispatchKeyEvent',{type:'keyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});
+  await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});
+  assert(await evaluate('document.activeElement.matches("#search-form button[type=submit]")'));
+  await cdp('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',windowsVirtualKeyCode:13});
+  await cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+  await waitFor('location.hash==="#search/checking" && !!document.querySelector(\'main a[href="#learn/checking"]\')');
+  assert(await evaluate('document.activeElement===document.querySelector("main")'));
+  await noOverflow('search results small phone');
   await go('#configuration');
   for(const detail of ['#facilitator-access','[data-setup-provider=openai]','[data-setup-provider=anthropic]','[data-setup-provider=google]'])await click(detail+' summary');
   await noOverflow('expanded setup guide small phone');
