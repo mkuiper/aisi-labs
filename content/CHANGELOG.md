@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-08 — check two fictional notices offline
+
+- Prompting and Context now ask learners to compare a sample with the supplied
+  evidence, correct the details and open the worked answer before optional live
+  practice. Prompting also asks learners to check how they describe later visits.
+- Inspected the bundled exercises, lesson links and shared renderer on
+  8 December. Prompting revision 6 and Context revision 7 retain their
+  13 November source review dates and fingerprints. No external pages or live
+  tools were checked.
+
 ## 2026-12-07 — finish chatbot practice when access is unavailable
 
 - The Getting started fallback leads directly to the fictional invitation,

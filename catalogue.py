@@ -103,9 +103,9 @@ LESSONS = [
      "facts": "Source A: an early Riverside Swap Day planning note dated 1 May says the event starts at 9 am on 16 May and that the venue is still to be confirmed. Source B: the organiser’s final notice dated 8 May explicitly replaces that plan. It says the event starts at 10 am on 16 May at Elm Hall. Neither source gives an end time or parking information.",
      "prompt": "Compare these fictional public sources. Identify their disagreement, explain which source governs and why, then give the supported event details and unanswered questions. Do not invent missing information. Sources: Source A: an early Riverside Swap Day planning note dated 1 May says the event starts at 9 am on 16 May and that the venue is still to be confirmed. Source B: the organiser’s final notice dated 8 May explicitly replaces that plan. It says the event starts at 10 am on 16 May at Elm Hall. Neither source gives an end time or parking information.",
      "steps": [
-          "Read the fictional facts and note what the answer must keep. With no account, review the flawed sample below.",
-          "For an optional live try, check the learning account, network and cost first. Paste this prompt into a Web & media chatbot yourself. Do not connect files, drives or other accounts.",
-          "Compare the reply with the facts. If you ask for one correction, check that revision yourself."
+          "Read the two fictional notices and the flawed sample below. Find the words in Source B that tell you which start time to use.",
+          "Rewrite the event details in one sentence. List what you still need to ask about, then open the explanation to compare your answer.",
+          "For an optional live try, check your learning account, network and costs first. Paste the prompt into a permitted chatbot yourself and use the same checks on its reply. Keep other files, drives and accounts disconnected."
      ],
      "checks": [
           "Does it identify the 9 am versus 10 am disagreement rather than combine the times?",
@@ -142,9 +142,9 @@ LESSONS = [
      "facts": "The fictional Hilltop Sketch Club meets on the first Sunday of each month, from 2 pm to 4 pm. New visitors must reserve a place by Friday. The first visit is free; later visits cost $5 each. Bring a pencil and paper. No venue address has been supplied.",
      "prompt": "Rewrite the notice for a first-time visitor in no more than 80 words. Keep all times, costs and conditions. Use only these fictional public practice facts. Do not invent missing details; list unanswered questions separately. Facts: The fictional Hilltop Sketch Club meets on the first Sunday of each month, from 2 pm to 4 pm. New visitors must reserve a place by Friday. The first visit is free; later visits cost $5 each. Bring a pencil and paper. No venue address has been supplied.",
      "steps": [
-          "Read the fictional facts and note what the answer must keep. With no account, review the flawed sample below.",
-          "For an optional live try, check the learning account, network and cost first. Paste this prompt into a Web & media chatbot yourself. Do not connect files, drives or other accounts.",
-          "Compare the reply with the facts. If you ask for one correction, check that revision yourself."
+          "Read the flawed sample below. Compare its schedule, booking instructions, prices and supplies with the fictional facts.",
+          "Draft a corrected notice for a first-time visitor. Leave the address as an unanswered question, then open the explanation to compare your rewrite.",
+          "For an optional live try, check your learning account, network and costs first. Paste the prompt into a permitted chatbot yourself and use the same checks on its reply. Keep other files, drives and accounts disconnected."
      ],
      "checks": [
           "Does it preserve the first-Sunday schedule, 2 pm to 4 pm and Friday reservation deadline?",
@@ -153,7 +153,7 @@ LESSONS = [
      ],
      "sample": "Come sketch with us every Sunday from 2 pm to 4 pm. All visits are free, and you can just turn up. We provide everything you need.",
      "explanation": "The sample changes first Sunday to every Sunday, drops the Friday reservation, makes every visit free and invents supplied materials. One faithful rewrite: Hilltop Sketch Club meets on the first Sunday of each month, 2 pm to 4 pm. Reserve a place by Friday. The first visit is free; later visits cost $5. Bring a pencil and paper. The address was not supplied. Shorter wording still has to keep the conditions.",
-     "reflection": "Ask for one correction. If another permitted chatbot is available, optionally try the identical prompt there. Note the date and displayed model/settings if available. Compare source fidelity and ease of use rather than declaring a best brand. Account access and costs may differ."
+     "reflection": "If your rewrite says ‘Free for new visitors’, what could a reader miss about later visits? Check your wording against the two prices in the facts."
 },
      "next_links": [["Try another everyday exercise", "#learn/context"], ["Browse public chatbot websites", "#web-chats/prompting"]],
      "worked_example": {

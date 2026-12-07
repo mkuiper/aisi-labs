@@ -14,14 +14,14 @@
     "notes": "Reviewed 2026-11-13: inspected full lesson, diagram, seven-step command_practice walkthrough, simulated terminal behaviour (pwd, ls, cat BRIEF.md, cd examples, cd .., clear, error boundaries) and scenario question against GNU Bash manual, Omarchy hotkeys documentation and local Bash/Coreutils behaviour. No real shell execution from the simulation or live learner trial."
   },
   "lesson:context": {
-    "revision": 6,
+    "revision": 7,
     "reviewed_at": "2026-11-13",
     "review_after_days": 90,
     "sha256": "042d7c7592ad5d00b770f172b072093ab952c33d78c485c91987cecc724276c3",
     "notes": "Reviewed 2026-11-13: re-read the lesson, Riverside Swap Day exercise, prompt-injection worked example and quiz against Anthropic context engineering (https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) and OWASP LLM01:2025 (https://genai.owasp.org/llmrisk/llm01-prompt-injection/). Tightened handover, evidence and source-instruction wording. Context limits and compaction loss are described, not measured on a live model. No injection attempt or model call."
   },
   "lesson:prompting": {
-    "revision": 5,
+    "revision": 6,
     "reviewed_at": "2026-11-13",
     "review_after_days": 90,
     "sha256": "813561152a5167405dffdb22b280ee24ce98cde92c5896d3abb289a267a40876",

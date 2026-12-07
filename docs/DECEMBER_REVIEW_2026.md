@@ -221,3 +221,30 @@ unit/HTTP discovery reported 69 tests with three socket permission errors.
 Isolated Chromium smoke stopped at hub startup. A separate temporary-root
 launch confirmed that the sandbox refused loopback socket creation. The
 keyboard flow, narrow layout and novice comprehension still need verification.
+
+## 8 December 2026, 08:00 AEDT — correct a fictional notice using supplied evidence
+
+Prompting and Context now follow the same sequence as Checking. Learners read
+a flawed sample, correct it from the supplied facts and compare their answer
+with the explanation before any optional chatbot practice. In Prompting they
+restore the Friday booking deadline and the $5 price for later visits. In
+Context they use the organiser’s explicit replacement notice to choose the
+10 am start and leave the end time and parking as open questions. Both
+exercises can be completed in Labs without an account.
+
+On 8 December, inspected the Getting started exercise links in
+`content/session_guides.json`, the four everyday exercises and lesson links
+in `catalogue.py` and `content/lessons.json`, and the shared practice renderer
+and its smoke coverage in `web/app.js` and `scripts/smoke.mjs`. No external
+pages were opened. This wording pass increments Prompting to revision 6 and
+Context to revision 7. Both retain their 13 November source review dates and
+fingerprints.
+
+The offline inventory moved from 47 in-date, seven changed and one unreviewed
+record to 46 in-date, eight changed and one unreviewed. HELM remains unreviewed.
+All 24 content tests, five JavaScript syntax checks, a local check of the lesson
+links, rendered steps and worked answers, and the diff whitespace check passed.
+Full unit/HTTP discovery reported 69 tests with three socket permission errors.
+Isolated browser smoke stopped at hub startup. A separate temporary-root launch
+confirmed that the sandbox refused loopback socket creation. Browser navigation,
+narrow layout and novice comprehension remain unverified.
