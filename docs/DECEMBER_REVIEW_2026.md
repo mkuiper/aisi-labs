@@ -248,3 +248,31 @@ Full unit/HTTP discovery reported 69 tests with three socket permission errors.
 Isolated browser smoke stopped at hub startup. A separate temporary-root launch
 confirmed that the sandbox refused loopback socket creation. Browser navigation,
 narrow layout and novice comprehension remain unverified.
+
+## 8 December 2026, 20:00 AEDT — check what a benchmark measured
+
+Interpreting benchmarks and model claims now gives learners fictional library
+opening-hours scores and asks whether they can use them to choose a model
+for summarising a notice. Learners can reveal an answer in Dig deeper and
+identify a relevant measure, such as whether summaries preserve dates and
+times. The check works without an account, a project or a live leaderboard.
+The original online comparison remains optional.
+
+On 8 December, inspected the lesson, its benchmark diagram and section
+renderer in `web/app.js`, and the HELM resource card and renderer in
+`content/resources.json` and `web/programme.js`. Read
+[Stanford’s 2022 HELM overview](https://crfm.stanford.edu/2022/11/17/helm.html),
+which describes coverage gaps, multiple measures and consistent comparison
+conditions. The [HELM landing page](https://crfm.stanford.edu/helm/) returned
+no readable lines in the source reader. Current suites, dates, model coverage
+and results remain unverified. Lesson revision 4 retains the 15 November
+source review date and fingerprint. The HELM resource stays unreviewed.
+
+The offline inventory moved from 46 in-date, eight changed and one unreviewed
+record to 45 in-date, nine changed and one unreviewed. All 24 content tests,
+five JavaScript syntax checks, a local check of the rendered fictional exercise
+and native answer disclosure, and the diff whitespace check passed. Full
+unit/HTTP discovery reported 69 tests with three socket permission errors.
+Isolated Chromium smoke stopped at hub startup. A separate temporary-root
+launch confirmed that loopback socket creation was refused. Browser keyboard
+use, narrow layout and novice comprehension remain unverified.

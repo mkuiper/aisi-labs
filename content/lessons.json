@@ -482,7 +482,12 @@
         "Spend ten minutes: inspect one relevant leaderboard, read one primary release note or model card linked from a tool profile, then skim one research paper’s method and limitations. Record what changed and one uncertainty. This is a suggested learner habit, not an automatic feed or update service in Labs."
       ],
       [
-        "An authored reading exercise—no model calls",
+        "Check whether the test covers your task",
+        "Offline practice with authored scores. In a fictional test, Model A answered 9 of 10 library opening-hours questions correctly. Model B answered 8. The test included no summaries. Can these scores help you choose a model to summarise a public library notice? Decide what the scores show and what evidence you still need, then open Dig deeper to check your answer.",
+        "Model A answered one more opening-hours question correctly in this test. The scores give you no evidence about which model writes better summaries. Look for a comparison on the same notices with a measure that matters to you, such as how often each model preserves dates and times."
+      ],
+      [
+        "Optional online reading exercise",
         "Use Keep current to pick two entries on the same task-specific board. In an Evidence check project, record the URL, date, metric, model/version, evaluation setup and uncertainty. Then find a second source. Explain one agreement or disagreement and one thing neither source measures. Do not download benchmark code or submit prompts to complete this exercise."
       ],
       [

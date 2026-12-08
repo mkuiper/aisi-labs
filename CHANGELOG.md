@@ -1,5 +1,10 @@
 # Changes
 
+## 8 December 2026 — check benchmark coverage offline
+
+- Interpreting benchmarks and model claims offers a fictional example with an
+  answer learners can reveal without opening a leaderboard.
+
 ## 7 December 2026 — submit search from the header
 
 - Use the visible Search button to find offline lessons, guides or tools by

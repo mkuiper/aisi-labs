@@ -298,7 +298,7 @@
     "reviewed_at": null,
     "review_after_days": 30,
     "sha256": "556762e2668cb6f240af7e46b49f0d331b6c5506d31fe84b7f7355a5fbff8039",
-    "notes": "Partial inspection on 2026-09-28, re-checked 2026-11-13 and 2026-11-29 Canberra: re-read the 2022 foundational article and the resource reading guidance. The article supports multiple metrics, explicit coverage gaps and controlled adaptation, and labels its findings a snapshot. The public HELM landing page returned no readable lines in the source reader on 2026-11-29; current suites, dates, model coverage and results could not be inspected. No benchmark or model call. Full resource review remains pending; revision, null review date and fingerprint retained. Evidence is in docs/WEEKEND_REVIEW_2026-11-27.md round 7."
+    "notes": "Partial inspection on 2026-09-28, re-checked 2026-11-13 and 2026-11-29 Canberra: re-read the 2022 foundational article and the resource reading guidance. The article supports multiple metrics, explicit coverage gaps and controlled adaptation, and labels its findings a snapshot. The public HELM landing page returned no readable lines in the source reader on 2026-11-29 and 2026-12-08; current suites, dates, model coverage and results could not be inspected. No benchmark or model call. Full resource review remains pending; revision, null review date and fingerprint retained. See docs/WEEKEND_REVIEW_2026-11-27.md round 7 and docs/DECEMBER_REVIEW_2026.md."
   },
   "resource:swe-bench": {
     "revision": 1,
@@ -322,7 +322,7 @@
     "notes": "Reviewed 2026-11-15: re-read the lesson, storyboard exercise, quiz and media diagram. Opened Adobe Firefly, Runway’s generative-video guide, Midjourney’s privacy page and the ComfyUI docs index. One studio can hold several models and operations. Midjourney creations can appear on Explore by default. Content Credentials and Adobe’s commercial-safety claim do not prove a picture. ComfyUI docs also describe cloud and partner calls. No sign-in, download or generation."
   },
   "lesson:reading-leaderboards": {
-    "revision": 3,
+    "revision": 4,
     "reviewed_at": "2026-11-15",
     "review_after_days": 90,
     "sha256": "a0c020f6edf0295252c4e98ded72522db3dd648e084b69563abb10c7f8e2227d",

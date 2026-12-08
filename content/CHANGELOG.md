@@ -1,5 +1,16 @@
 # Learning material history
 
+## 2026-12-08 — check whether a benchmark covers your task
+
+- Interpreting benchmarks and model claims uses fictional opening-hours scores
+  to help learners decide whether the test supports choosing a model for
+  summarising a library notice. Learners can reveal the answer offline.
+- On 8 December, read Stanford’s 2022 HELM overview on coverage and measures.
+  The current HELM landing page returned no readable lines in the source
+  reader. Lesson revision 4 retains its 15 November source review date and
+  fingerprint. The HELM resource remains unreviewed.
+  See the December review log for both destinations and verification.
+
 ## 2026-12-08 — check two fictional notices offline
 
 - Prompting and Context now ask learners to compare a sample with the supplied
