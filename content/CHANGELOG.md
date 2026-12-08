@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-09 — check what appears in a public report
+
+- The Permissions & responsible exploration question asks learners to select
+  a usable source and identify a published detail using fictional evidence.
+  They can compare their answer with feedback without opening a file or using
+  an account.
+- Inspected the lesson, permission diagram, quiz renderer and programme
+  boundaries on 9 December. Revision 6 retains the 24 November source review
+  date and fingerprint. No external pages were opened.
+
 ## 2026-12-08 — check whether a benchmark covers your task
 
 - Interpreting benchmarks and model claims uses fictional opening-hours scores

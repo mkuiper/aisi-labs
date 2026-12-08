@@ -276,3 +276,27 @@ unit/HTTP discovery reported 69 tests with three socket permission errors.
 Isolated Chromium smoke stopped at hub startup. A separate temporary-root
 launch confirmed that loopback socket creation was refused. Browser keyboard
 use, narrow layout and novice comprehension remain unverified.
+
+## 9 December 2026, 08:00 AEDT — check which details are public
+
+The Permissions & responsible exploration question now gives learners two
+facts from a fictional library report and its internal work copy. Learners
+can choose the checked public report, identify the published attendance
+figure of 24, and compare their reasoning with the feedback. The provisional
+budget stays out of the summary because it was never published. The question
+works without a live report, an account or a tool launch.
+
+On 9 December, inspected the lesson in `catalogue.py`, the permission
+diagram and quiz feedback renderer in `web/app.js`, and the public-only
+rules in `docs/PROGRAMME.md`. No external pages were opened. The wording
+pass increments `lesson:responsible-use` to revision 6 and retains its
+24 November source review date and fingerprint.
+
+The offline inventory moved from 45 in-date, nine changed and one unreviewed
+record to 44 in-date, ten changed and one unreviewed. HELM remains unreviewed.
+All 24 content tests, five JavaScript syntax checks, a local check of the
+fictional question and answer feedback, and the diff whitespace check passed.
+Full unit/HTTP discovery reported 69 tests with three socket permission
+errors. Isolated browser smoke stopped at hub startup. A separate
+temporary-root launch confirmed that loopback socket creation was refused.
+Browser interaction, narrow layout and novice comprehension remain unverified.

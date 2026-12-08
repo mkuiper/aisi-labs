@@ -56,7 +56,7 @@
     "notes": "Reviewed 2026-11-22: re-read the full lesson, instruction-file and enforcement deeper-detail notes, diagram, ROLE.md exercise and scenario question/option_feedback against OpenClaw agent-workspace conventions (SOUL.md is persona, tone and boundaries; AGENTS.md is operating instructions; the workspace is the default cwd, not a hard sandbox), Claude Code memory docs, the Codex AGENTS.md guide and OpenCode rules. Corrected the instruction-file sentence: Claude Code reads AGENTS.md when there is no CLAUDE.md, and OpenCode falls back to CLAUDE.md. Added those three pages as sources. The ROLE.md exercise was not run because it needs a model call."
   },
   "lesson:responsible-use": {
-    "revision": 5,
+    "revision": 6,
     "reviewed_at": "2026-11-24",
     "review_after_days": 90,
     "sha256": "9c64bf5fb68b9f711430829bb77cfc12ac87f07919a0b7fe6fbfc0c551603d29",
