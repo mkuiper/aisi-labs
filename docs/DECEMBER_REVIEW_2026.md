@@ -323,3 +323,27 @@ with three socket permission errors. Isolated Chromium smoke stopped at hub
 startup. A separate temporary-root launch confirmed that loopback socket
 creation was refused. Browser interaction, narrow layout and novice
 comprehension remain unverified.
+
+## 10 December 2026, 08:00 AEDT — check where a model will run
+
+The Understanding open models exercise now gives learners a fictional model
+card and runner settings. They can identify the setting that places the run
+on a hosted service and reveal why downloadable weights alone do not tell
+them where the model will run. The exercise works in Labs without an account,
+project or download. The publisher-card worksheet is optional online practice.
+
+On 10 December, inspected the lesson in `content/lessons.json`, the worksheet
+in `docs/OPEN_MODELS.md`, the diagram in `web/programme.js`, the disclosure
+renderer in `web/app.js` and the lesson checks in `scripts/smoke.mjs`. No
+external pages were opened. This wording pass increments `lesson:open-models`
+to revision 6 and retains its 24 November source review date and fingerprint.
+Publisher claims, live links and real runner behaviour were outside this pass.
+
+The offline inventory moved from 43 in-date, eleven changed and one unreviewed
+record to 42 in-date, twelve changed and one unreviewed. HELM remains unreviewed.
+All 24 content tests, five JavaScript syntax checks, a local render check of
+the fictional evidence and answer disclosure, and the diff whitespace check
+passed. Full unit/HTTP discovery reported 69 tests with three socket permission
+errors. Isolated Chromium smoke stopped at hub startup. A separate temporary-root
+launch confirmed that loopback socket creation was refused. Browser interaction,
+narrow layout and novice comprehension remain unverified.

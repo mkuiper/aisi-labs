@@ -316,8 +316,9 @@
         "Local inference can keep the inference step on the device, but web search, plugins, telemetry or cloud fallbacks may still send data away. Models and runners are software supply-chain decisions. Do not execute unreviewed download scripts or enable repository code just because a model page suggests it. No installation or download happens in this lesson."
       ],
       [
-        "A no-download exercise",
-        "Open the linked Qwen3-0.6B publisher card as a concrete reading example, not a newest-or-best recommendation. In a blank project, record its publisher, checkpoint, licence label, intended task, limitations and a question still unanswered. Decide what you would need to verify before running it. Then read Programme & guides → Open-model field guide for a comparison worksheet."
+        "Check where a model will run",
+        "Fictional example: a model card says ‘Weights available for download’. The runner’s settings say ‘Run on: hosted service’. You want to run the model on the learning laptop. Which line tells you where this run is configured to happen? Compare your answer in Dig deeper. You can finish this check here in Labs.",
+        "‘Run on: hosted service’ tells you that the configured run uses the provider’s servers. The download line tells you the weights are available. Before proposing a local trial, check whether the runner can load that exact release on the laptop and what its licence permits. For optional online practice, read the linked Qwen3-0.6B publisher card and use the field guide worksheet to record what it tells you and what you still need to check."
       ]
     ],
     "takeaway": "Check three things separately: what is released and permitted, where inference runs, and what the surrounding tools can access. Even fully offline use in this programme is ONLY for public information—never OFFICIAL material or government-network connections.",

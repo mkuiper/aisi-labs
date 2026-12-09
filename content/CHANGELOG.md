@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-12-10 — check where a model will run
+
+- Understanding open models lets learners compare an authored model-card
+  excerpt with fictional runner settings and reveal the answer in Labs.
+  The publisher-card worksheet remains optional online practice.
+- Inspected the lesson, field guide, diagram and section renderer on
+  10 December. Revision 6 retains the 24 November source review date and
+  fingerprint. No external pages were opened.
+
 ## 2026-12-09 — check a synthetic clip’s caption
 
 - Generating images and video responsibly asks learners to compare a fictional
