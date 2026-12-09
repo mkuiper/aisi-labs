@@ -418,14 +418,14 @@
       ]
     ],
     "takeaway": "Brief → generate only if appropriate → review and label. Evaluate misleading details as carefully as visual quality.",
-    "question": "You generate a fictional scene from a public-domain photograph. The exported clip includes a provenance record. Which conclusion is justified?",
+    "question": "A fictional community garden’s published notice says its first open day is next Saturday. An AI-generated clip has the caption “Crowds at last Saturday’s open day” and a file record saying AI was used. What would you do before sharing the clip?",
     "options": [
-      "The photograph’s public-domain status also resolves rights questions for any new elements in the clip.",
-      "The record establishes the editing history, so review can focus on captions and export quality.",
-      "The record may document creation steps, but depicted claims and sharing rights still need review."
+      "Keep the caption and add an AI-generated label.",
+      "Change the caption to “Crowds at next Saturday’s open day” and keep the AI-generated label.",
+      "Caption it as an AI-generated illustration for the upcoming open day, then check the clip and whether it can be shared."
     ],
     "correct": 2,
-    "feedback": "Provenance can help explain origin without proving truth or permission. Inspect the whole clip, label synthetic work and check rights and the programme’s sharing procedure.",
+    "feedback": "The notice supports an upcoming first open day. It gives no evidence of a crowd. The file record describes how the clip was made. Use an illustration caption, review the whole clip and check rights and the programme’s sharing procedure.",
     "sources": [
       [
         "Adobe Firefly overview",
@@ -445,9 +445,9 @@
       ]
     ],
     "option_feedback": [
-      "The input’s status does not settle every issue introduced by generation, such as a new likeness, logo or misleading implied claim. Review the output and context separately.",
-      "A provenance record may be incomplete and does not establish that the scene is accurate or appropriate to share. Review the entire clip, not only its presentation.",
-      "Provenance can help explain origin without proving truth or permission. Inspect the whole clip, label synthetic work and check rights and the programme’s sharing procedure."
+      "The label tells viewers AI was used. The caption still describes a past event, while the notice says the first open day is next Saturday.",
+      "The date now agrees with the notice, but “Crowds at” still presents the scene as if people attended. The notice gives no evidence of attendance.",
+      "The notice supports an upcoming first open day. It gives no evidence of a crowd. The file record describes how the clip was made. Use an illustration caption, review the whole clip and check rights and the programme’s sharing procedure."
     ]
   },
   {

@@ -300,3 +300,26 @@ Full unit/HTTP discovery reported 69 tests with three socket permission
 errors. Isolated browser smoke stopped at hub startup. A separate
 temporary-root launch confirmed that loopback socket creation was refused.
 Browser interaction, narrow layout and novice comprehension remain unverified.
+
+## 9 December 2026, 20:00 AEDT — check a synthetic clip’s caption
+
+The media lesson now gives learners a fictional published garden notice and
+a caption for an AI-generated clip. Learners can check the date, spot the
+unsupported crowd claim and compare three choices with feedback. They can
+complete the check in Labs without an account, a clip or a generation tool.
+
+On 9 December, inspected the lesson in `content/lessons.json`, the media
+diagram and quiz renderer in `web/app.js`, and the quiz and narrow-layout
+checks in `scripts/smoke.mjs`. No external pages were opened. Lesson revision
+4 retains the 15 November source review date and fingerprint. Provider
+claims and link availability were outside this wording pass.
+
+The offline inventory moved from 44 in-date, ten changed and one unreviewed
+record to 43 in-date, eleven changed and one unreviewed. HELM remains
+unreviewed. All 24 content tests, five JavaScript syntax checks, a local
+check of the fictional evidence and three answer explanations, and the
+diff whitespace check passed. Full unit/HTTP discovery reported 69 tests
+with three socket permission errors. Isolated Chromium smoke stopped at hub
+startup. A separate temporary-root launch confirmed that loopback socket
+creation was refused. Browser interaction, narrow layout and novice
+comprehension remain unverified.

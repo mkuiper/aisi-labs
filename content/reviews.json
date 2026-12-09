@@ -315,7 +315,7 @@
     "notes": "Reviewed 2026-11-13: inspected linked Hugging Face Papers feed and reading cautions (trending vs peer review, repository risk checks). No downloads or code execution."
   },
   "lesson:image-video": {
-    "revision": 3,
+    "revision": 4,
     "reviewed_at": "2026-11-15",
     "review_after_days": 90,
     "sha256": "c93e6ba5892879f709d9f015f379494240b17be025668c28c4fc3ec4432ce760",

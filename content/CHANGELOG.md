@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-09 — check a synthetic clip’s caption
+
+- Generating images and video responsibly asks learners to compare a fictional
+  clip caption with a published event notice. Learners can identify the wrong
+  date and the unsupported crowd claim and compare their answer with feedback
+  without viewing or generating a clip.
+- Inspected the authored lesson, media diagram and quiz renderer on 9 December.
+  Revision 4 retains the 15 November source review date and fingerprint.
+  No external pages were opened.
+
 ## 2026-12-09 — check what appears in a public report
 
 - The Permissions & responsible exploration question asks learners to select
