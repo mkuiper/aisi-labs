@@ -42,7 +42,7 @@
     "notes": "Reviewed 2026-11-13: re-read the lesson, repair-cafe exercise (E1–E4; 12/20 = 60%), four-response worked example and quiz against Anthropic reduce-hallucinations guidance (https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations). Clarified that an unmeasured benefit is not a measured zero. No provider call."
   },
   "lesson:memory": {
-    "revision": 4,
+    "revision": 5,
     "reviewed_at": "2026-11-22",
     "review_after_days": 90,
     "sha256": "d73197775d22b8ad7e46542c70304fa9e3a2f6637ed46c46f79a42aec67b4225",

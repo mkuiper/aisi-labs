@@ -347,3 +347,28 @@ passed. Full unit/HTTP discovery reported 69 tests with three socket permission
 errors. Isolated Chromium smoke stopped at hub startup. A separate temporary-root
 launch confirmed that loopback socket creation was refused. Browser interaction,
 narrow layout and novice comprehension remain unverified.
+
+## 10 December 2026, 20:00 AEDT — trace a remembered detail
+
+The Memory lesson’s practical comparison previously needed two assistant
+sessions. Learners can now compare a fictional earlier chat, a saved note
+loaded in a fresh chat and the fresh answer. They can identify where the old
+1 pm time came from and reveal what to check after correcting the note.
+The exercise works in Labs without an account, project or tool launch.
+
+On 10 December, inspected the Memory lesson and question in `catalogue.py`,
+the diagram and section disclosure in `web/app.js`, and existing quiz and
+narrow-layout coverage in `scripts/smoke.mjs`. No external pages were opened.
+This wording pass increments `lesson:memory` to revision 5 and retains its
+22 November source review date and fingerprint. Real memory storage and
+loading behaviour were outside this pass.
+
+The offline inventory moved from 42 in-date, twelve changed and one
+unreviewed record to 41 in-date, thirteen changed and one unreviewed.
+HELM remains unreviewed. All 24 content tests, five JavaScript syntax checks,
+a local check of the rendered fictional example and answer disclosure, and
+the diff whitespace check passed on Omarchy 4.5.0. Full unit/HTTP discovery
+reported 69 tests with three socket permission errors. Isolated Chromium
+smoke stopped at hub startup. A separate temporary-root launch confirmed that
+loopback socket creation was refused. Keyboard interaction, narrow layout
+and novice comprehension remain unverified.

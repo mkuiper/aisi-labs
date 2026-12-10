@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-12-10 — trace a remembered detail
+
+- Memory gives learners a fictional earlier chat, loaded note and fresh answer
+  to compare in Labs. Dig deeper explains which text accounts for the old time
+  and what to check after correcting the saved note.
+- Inspected the lesson, diagram and disclosure renderer on 10 December.
+  Revision 5 retains the 22 November source review date and fingerprint.
+  No external pages were opened or tool behaviour verified.
+
 ## 2026-12-10 — check where a model will run
 
 - Understanding open models lets learners compare an authored model-card
