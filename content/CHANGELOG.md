@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-12-11 — check style and facts separately
+
+- The Identity lesson uses a fictional seed swap notice and two authored
+  drafts. Learners can check the plain-language instruction and both facts
+  in Labs, then reveal the answer without an assistant account.
+- Inspected the lesson, diagram and disclosure renderer on 11 December.
+  Revision 6 retains the 22 November source review date and fingerprint.
+  No external pages were opened. Tool-specific file loading was outside this pass.
+
 ## 2026-12-10 — trace a remembered detail
 
 - Memory gives learners a fictional earlier chat, loaded note and fresh answer

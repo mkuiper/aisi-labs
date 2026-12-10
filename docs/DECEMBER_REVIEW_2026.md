@@ -372,3 +372,29 @@ reported 69 tests with three socket permission errors. Isolated Chromium
 smoke stopped at hub startup. A separate temporary-root launch confirmed that
 loopback socket creation was refused. Keyboard interaction, narrow layout
 and novice comprehension remain unverified.
+
+## 11 December 2026, 08:00 AEDT — check style and facts separately
+
+The Identity lesson’s style exercise previously required a project and an
+assistant. Learners can now compare two authored drafts with a fictional seed
+swap notice, choose the draft that uses short, plain sentences and verify the
+10 am start and free entry in both drafts. Dig deeper explains both checks.
+The permission question now introduces its fictional guidance file directly.
+The activity can be completed in Labs without an account or tool launch.
+
+On 11 December, inspected the lesson in `catalogue.py`, its identity diagram,
+product strip and disclosure renderer in `web/app.js`, and the existing
+lesson coverage in `scripts/smoke.mjs`. No external pages were opened.
+Revision 6 retains the 22 November source review date and fingerprint.
+Tool-specific instruction-file loading was outside this wording pass.
+
+The offline inventory moved from 41 in-date, thirteen changed and one
+unreviewed record to 40 in-date, fourteen changed and one unreviewed.
+HELM remains unreviewed. On Omarchy 4.5.0, the first unit/HTTP run passed
+80 tests. After the final question wording edit, the rerun reported 69 tests
+and three socket permission errors. All 24 content tests, five JavaScript
+syntax checks, a local render check of the drafts, permission question and
+answer disclosure, and the diff whitespace check passed. Isolated browser
+smoke was stopped without a result. A separate hub launch with temporary
+state confirmed that loopback socket creation was refused. Browser keyboard
+interaction, narrow layout and novice comprehension remain unverified.

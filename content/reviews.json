@@ -49,7 +49,7 @@
     "notes": "Reviewed 2026-11-22: re-read the full lesson, context/persistent-note/RAG deeper-detail notes, diagram, controlled two-session comparison exercise and scenario question/option_feedback against OpenClaw memory documentation (plain Markdown files such as MEMORY.md and daily notes; 'The model only remembers what gets saved to disk'; memory_search retrieval; a memory flush before compaction). Inspected the blank lab brief the exercise uses. Text unchanged. The exercise was not run because it needs a model call."
   },
   "lesson:identity": {
-    "revision": 5,
+    "revision": 6,
     "reviewed_at": "2026-11-22",
     "review_after_days": 90,
     "sha256": "967ab4705a0ce842adf9133969242c9b3adcfad3a13d5ffc646ce1b5cf684f08",

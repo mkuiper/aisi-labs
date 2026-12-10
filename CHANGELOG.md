@@ -1,5 +1,10 @@
 # Changes
 
+## 11 December 2026 — check a style instruction offline
+
+- The Identity lesson lets learners compare two fictional drafts for plain
+  language and check that both preserve the facts in the supplied notice.
+
 ## 8 December 2026 — check benchmark coverage offline
 
 - Interpreting benchmarks and model claims offers a fictional example with an
