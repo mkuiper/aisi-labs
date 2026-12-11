@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-12 — recover a detail dropped from a chat summary
+
+- AI basics defines tokens when introducing the context window, links to the
+  existing Token glossary entry and asks learners to recover Friday’s booking
+  deadline from a fictional notice before requesting a reminder.
+- On 12 December, inspected the lesson, basics diagram, section disclosure,
+  glossary route and browser checks in the repository. Revision 7 retains the
+  14 November source review date and fingerprint. No external pages were
+  opened. Live context limits and chat summarisation were outside this pass.
+
 ## 2026-12-11 — identify a reusable source check
 
 - Tools, MCP & skills uses a fictional library notice scenario. Learners can

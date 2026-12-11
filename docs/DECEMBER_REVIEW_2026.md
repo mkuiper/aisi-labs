@@ -421,3 +421,29 @@ Full unit/HTTP discovery reported 69 tests with three socket permission
 errors. Isolated Chromium smoke stopped at hub startup. A separate hub launch
 with temporary state confirmed that loopback socket creation was refused.
 Browser interaction, narrow layout and novice comprehension remain unverified.
+
+## 12 December 2026, 08:00 AEDT — recover a detail dropped from a chat summary
+
+AI basics now explains tokens in plain language when introducing the context
+window. In a fictional chat, learners compare the original notice with a short
+summary and identify the missing Friday booking deadline. Dig deeper shows
+what to put back and what to check in a reminder. The lesson links directly to
+the Token glossary entry. The check works in Labs without an account, project
+or tool launch.
+
+On 12 December, inspected the AI basics lesson and Token glossary entry in
+`content/lessons.json`, the simplified model diagram, section renderer and
+glossary route in `web/app.js`, and the existing lesson and glossary checks
+in `scripts/smoke.mjs`. No external pages were opened. Revision 7 retains
+the 14 November source review date and fingerprint. Real context limits
+and chat summarisation were outside this wording pass.
+
+The offline inventory held at 39 in-date, 15 changed and one unreviewed
+record. HELM remains unreviewed. On Omarchy 4.5.0, all 24 content tests,
+five JavaScript syntax checks, a local render check of the evidence,
+answer disclosure and glossary target, and the diff whitespace check
+passed. Full unit/HTTP discovery reported 69 tests with three socket
+permission errors. Isolated Chromium smoke was stopped without a result.
+A separate hub launch with temporary state confirmed that loopback socket
+creation was refused. Keyboard interaction, narrow layout and novice
+comprehension remain unverified.

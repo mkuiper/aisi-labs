@@ -27,8 +27,8 @@
       ],
       [
         "Your message is part of the context",
-        "A prompt is your request. Context can also include earlier messages, instructions and selected files or tool results. The context window is how many tokens fit in one request. Do not assume every earlier detail, or every file on the laptop, is included.",
-        "Many applications send one package: instructions, the conversation, and any file excerpts or tool results they include. Only that package is available for the reply. Near the context-window limit, older turns may be dropped or summarised, and a summary can omit a time or a condition."
+        "A prompt is your request. Context can also include earlier messages, instructions and selected file excerpts or tool results. The context window limits how much fits in one request. It is measured in tokens, which are chunks of text such as whole words or parts of words. Try it with a fictional chat. The original notice says bookings close Friday. The latest request contains only the summary ‘Bookings are required’. Which detail from the notice should you put back before asking for a booking reminder?",
+        "Put back ‘Bookings close Friday’ and check that the reminder keeps Friday. The summary says to book but leaves out the deadline. When a long chat is shortened, compare any summary with the original public notice before relying on it."
       ],
       [
         "A website and an API are ways to access software",
@@ -91,6 +91,10 @@
       [
         "Review training in the glossary",
         "#glossary/training"
+      ],
+      [
+        "Review tokens in the glossary",
+        "#glossary/token"
       ]
     ],
     "glossary": [

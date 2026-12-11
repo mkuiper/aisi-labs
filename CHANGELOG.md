@@ -1,5 +1,10 @@
 # Changes
 
+## 12 December 2026 — check what a chat summary left out
+
+- AI basics explains tokens in plain language and gives learners a fictional
+  booking deadline to recover without opening a chatbot.
+
 ## 11 December 2026 — recognise a reusable source check
 
 - The Tools, MCP & skills question uses a fictional library notice to show
