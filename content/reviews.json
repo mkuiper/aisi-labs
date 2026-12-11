@@ -28,7 +28,7 @@
     "notes": "Reviewed 2026-11-13: re-read the lesson, Hilltop Sketch Club exercise, worked brief and quiz against Anthropic prompting best practices (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices). The page is Claude guidance used as a transferable writing practice, not a test of other products. No live generation or model comparison."
   },
   "lesson:tools-skills": {
-    "revision": 6,
+    "revision": 7,
     "reviewed_at": "2026-11-24",
     "review_after_days": 90,
     "sha256": "365d991d53b8145d6de7c1ffc01f8365c2586768d9a09d1c30757c430b7b9e8b",

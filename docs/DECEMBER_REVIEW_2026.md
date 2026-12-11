@@ -398,3 +398,26 @@ answer disclosure, and the diff whitespace check passed. Isolated browser
 smoke was stopped without a result. A separate hub launch with temporary
 state confirmed that loopback socket creation was refused. Browser keyboard
 interaction, narrow layout and novice comprehension remain unverified.
+
+## 11 December 2026, 20:00 AEDT — identify a reusable source check
+
+The Tools, MCP & skills question now gives learners a fictional library notice
+scenario. They can choose an instruction to compare the summary’s start time
+and booking details with the current notice, then read why another connection
+or a saved example leaves the comparison step unresolved. The question and
+all three explanations are available in Labs without an account or tool launch.
+
+On 11 December, inspected the lesson in `catalogue.py`, its diagram and
+question renderer in `web/app.js`, and the existing feedback and layout
+checks in `scripts/smoke.mjs`. No external pages were opened. Revision 7
+retains the 24 November source review date and fingerprint. Live skill
+loading, MCP behaviour and source availability were outside this wording pass.
+
+The offline inventory moved from 40 in-date, fourteen changed and one
+unreviewed record to 39 in-date, fifteen changed and one unreviewed.
+HELM remains unreviewed. All 24 content tests, five JavaScript syntax checks,
+a local render and question-data check, and the diff whitespace check passed.
+Full unit/HTTP discovery reported 69 tests with three socket permission
+errors. Isolated Chromium smoke stopped at hub startup. A separate hub launch
+with temporary state confirmed that loopback socket creation was refused.
+Browser interaction, narrow layout and novice comprehension remain unverified.

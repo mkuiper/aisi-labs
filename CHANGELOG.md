@@ -1,5 +1,10 @@
 # Changes
 
+## 11 December 2026 — recognise a reusable source check
+
+- The Tools, MCP & skills question uses a fictional library notice to show
+  what a reusable fact-checking instruction adds to an existing search tool.
+
 ## 11 December 2026 — check a style instruction offline
 
 - The Identity lesson lets learners compare two fictional drafts for plain

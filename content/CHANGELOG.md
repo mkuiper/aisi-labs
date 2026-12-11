@@ -1,5 +1,14 @@
 # Learning material history
 
+## 2026-12-11 — identify a reusable source check
+
+- Tools, MCP & skills uses a fictional library notice scenario. Learners can
+  distinguish a repeatable check of the summary’s time and booking details from
+  finding the notice or saving an example, with feedback for all three choices.
+- Inspected the lesson, diagram and question renderer on 11 December. Revision
+  7 retains the 24 November source review date and fingerprint. No external
+  pages were opened. Live skill loading and MCP behaviour were outside this pass.
+
 ## 2026-12-11 — check style and facts separately
 
 - The Identity lesson uses a fictional seed swap notice and two authored
