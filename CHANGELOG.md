@@ -1,5 +1,10 @@
 # Changes
 
+## 12 December 2026 — check token usage across a retry
+
+- Models, tokens & where work happens uses a fictional usage record to help
+  learners count input tokens across a retry without opening a provider account.
+
 ## 12 December 2026 — check what a chat summary left out
 
 - AI basics explains tokens in plain language and gives learners a fictional

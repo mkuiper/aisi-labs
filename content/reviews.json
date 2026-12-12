@@ -63,7 +63,7 @@
     "notes": "Reviewed 2026-11-24 after the 2026-11-23 option_feedback wording pass: re-read the full lesson, question and all option_feedback against docs/PROGRAMME.md boundaries (ONLY public information; NEVER government networks) and OWASP LLM01:2025 (indirect injection via websites or files; sensitive-information disclosure and unauthorised function access as impacts; least privilege, human approval for high-risk actions and separating untrusted content as mitigations; no fool-proof prevention). OWASP now also links a 2026 Top 10 edition, not read. Inspected the evidence lab brief. Text unchanged this review. No network, incident or key-revocation step was exercised."
   },
   "lesson:models-costs": {
-    "revision": 6,
+    "revision": 7,
     "reviewed_at": "2026-11-15",
     "review_after_days": 90,
     "sha256": "ff5de6ea7ae204d585c94b2dedadac11ac08f48a57121d23dc647c687b4e07ae",

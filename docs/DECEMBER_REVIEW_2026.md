@@ -447,3 +447,28 @@ permission errors. Isolated Chromium smoke was stopped without a result.
 A separate hub launch with temporary state confirmed that loopback socket
 creation was refused. Keyboard interaction, narrow layout and novice
 comprehension remain unverified.
+
+## 12 December 2026, 20:00 AEDT — count input tokens across a retry
+
+The Models, tokens & where work happens question previously asked learners
+which records to inspect without giving them a usage record. Learners can now
+use a fictional library notice scenario to add the two 200-token inputs and
+keep the 40 output tokens separate. The question and feedback for all three
+answers are available in Labs without an account, project or tool launch.
+
+On 12 December, inspected the lesson in `catalogue.py`, the cloud diagram,
+lesson renderer and answer handler in `web/app.js`, and existing lesson and
+quiz coverage in `scripts/smoke.mjs`. No external pages were opened. This
+wording pass increments `lesson:models-costs` to revision 7 and retains its
+15 November source review date and fingerprint. Real billing, rates and retry
+behaviour were outside this pass.
+
+The offline inventory moved from 39 in-date, 15 changed and one unreviewed
+record to 38 in-date, 16 changed and one unreviewed. HELM remains unreviewed.
+All 24 content tests, five JavaScript syntax checks, a local Node check of the
+rendered question and all three feedback choices, and the diff whitespace
+check passed. Full unit/HTTP discovery reported 69 tests with three socket
+permission errors. Isolated Chromium smoke stopped at hub startup. A separate
+hub launch with temporary state confirmed that loopback socket creation was
+refused. Browser interaction, narrow layout and novice comprehension remain
+unverified.

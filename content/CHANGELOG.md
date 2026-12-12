@@ -1,5 +1,15 @@
 # Learning material history
 
+## 2026-12-12 — count input tokens across a retry
+
+- Models, tokens & where work happens gives learners a fictional usage record
+  to total the input tokens from a request and its retry, keeping the reply’s
+  output tokens separate. Learners can check all three answers in Labs.
+- On 12 December, inspected the lesson, cloud diagram, question renderer and
+  existing browser coverage. Revision 7 retains the 15 November source review
+  date and fingerprint. No external pages were opened. Real billing, rates
+  and retry behaviour were outside this pass.
+
 ## 2026-12-12 — recover a detail dropped from a chat summary
 
 - AI basics defines tokens when introducing the context window, links to the
